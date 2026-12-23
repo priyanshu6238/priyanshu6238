@@ -1,0 +1,5726 @@
+{
+ "fetchedAt": "2026-12-23T05:08:19.441Z",
+ "createdAt": "2022-08-19T19:33:43Z",
+ "followers": 3,
+ "publicRepos": 16,
+ "lastYearTotal": 1244,
+ "perYear": {
+  "2022": 7,
+  "2023": 7,
+  "2024": 4,
+  "2025": 544,
+  "2026": 1228
+ },
+ "days": [
+  {
+   "date": "2025-12-21",
+   "contributionCount": 0
+  },
+  {
+   "date": "2025-12-22",
+   "contributionCount": 1
+  },
+  {
+   "date": "2025-12-23",
+   "contributionCount": 1
+  },
+  {
+   "date": "2025-12-24",
+   "contributionCount": 0
+  },
+  {
+   "date": "2025-12-25",
+   "contributionCount": 1
+  },
+  {
+   "date": "2025-12-26",
+   "contributionCount": 6
+  },
+  {
+   "date": "2025-12-27",
+   "contributionCount": 0
+  },
+  {
+   "date": "2025-12-28",
+   "contributionCount": 0
+  },
+  {
+   "date": "2025-12-29",
+   "contributionCount": 2
+  },
+  {
+   "date": "2025-12-30",
+   "contributionCount": 2
+  },
+  {
+   "date": "2025-12-31",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-01-01",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-02",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-03",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-04",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-05",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-06",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-07",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-08",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-09",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-10",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-11",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-12",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-13",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-01-14",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-01-15",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-01-16",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-17",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-01-18",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-01-19",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-01-20",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-21",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-22",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-01-23",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-24",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-25",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-26",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-01-27",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-01-28",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-01-29",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-01-30",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-01-31",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-01",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-02",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-02-03",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-02-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-02-05",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-02-06",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-02-07",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-02-08",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-02-09",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-02-10",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-02-11",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-02-12",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-02-13",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-02-14",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-15",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-16",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-02-17",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-18",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-19",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-21",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-02-22",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-02-23",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-02-24",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-02-25",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-02-26",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-02-27",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-02-28",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-03-01",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-03-02",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-03-03",
+   "contributionCount": 17
+  },
+  {
+   "date": "2026-03-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-03-05",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-03-06",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-03-07",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-08",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-09",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-03-10",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-03-11",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-03-12",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-03-13",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-03-14",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-03-15",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-16",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-03-17",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-03-18",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-03-19",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-03-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-21",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-22",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-23",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-24",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-25",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-26",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-27",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-28",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-29",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-30",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-03-31",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-04-01",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-04-02",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-04-03",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-04",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-05",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-06",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-04-07",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-04-08",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-04-09",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-04-10",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-04-11",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-12",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-13",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-04-14",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-04-15",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-16",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-17",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-04-18",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-19",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-21",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-22",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-23",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-24",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-04-25",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-04-26",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-04-27",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-04-28",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-04-29",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-04-30",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-01",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-02",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-05-03",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-04",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-05-05",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-05-06",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-07",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-05-08",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-05-09",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-10",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-11",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-12",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-05-13",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-05-14",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-05-15",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-05-16",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-17",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-18",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-19",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-20",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-21",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-22",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-05-23",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-05-24",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-05-25",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-26",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-05-27",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-28",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-05-29",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-05-30",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-05-31",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-06-01",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-02",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-06-03",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-04",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-05",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-06-06",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-06-07",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-06-08",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-09",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-10",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-11",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-06-12",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-13",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-06-14",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-06-15",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-06-16",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-17",
+   "contributionCount": 16
+  },
+  {
+   "date": "2026-06-18",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-19",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-06-21",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-06-22",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-06-23",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-24",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-25",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-06-26",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-06-27",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-28",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-06-29",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-06-30",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-07-01",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-07-02",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-07-03",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-04",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-07-05",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-07-06",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-07-07",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-07-08",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-09",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-07-10",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-07-11",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-07-12",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-07-13",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-14",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-07-15",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-07-16",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-07-17",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-07-18",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-07-19",
+   "contributionCount": 69
+  },
+  {
+   "date": "2026-07-20",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-07-21",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-07-22",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-07-23",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-07-24",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-07-25",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-07-26",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-07-27",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-07-28",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-07-29",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-07-30",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-07-31",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-08-01",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-08-02",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-03",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-08-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-08-05",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-08-06",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-07",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-08-08",
+   "contributionCount": 16
+  },
+  {
+   "date": "2026-08-09",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-10",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-08-11",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-08-12",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-08-13",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-08-14",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-08-15",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-08-16",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-08-17",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-08-18",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-19",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-08-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-08-21",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-08-22",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-08-23",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-08-24",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-08-25",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-08-26",
+   "contributionCount": 14
+  },
+  {
+   "date": "2026-08-27",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-08-28",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-08-29",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-08-30",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-08-31",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-01",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-09-02",
+   "contributionCount": 12
+  },
+  {
+   "date": "2026-09-03",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-09-04",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-09-05",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-06",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-07",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-09-08",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-09-09",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-09-10",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-09-11",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-09-12",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-13",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-14",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-09-15",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-16",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-09-17",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-09-18",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-09-19",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-21",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-09-22",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-09-23",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-09-24",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-25",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-26",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-27",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-09-28",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-09-29",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-09-30",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-01",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-10-02",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-03",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-04",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-05",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-10-06",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-07",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-10-08",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-09",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-10",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-11",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-12",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-10-13",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-14",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-10-15",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-16",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-17",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-18",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-19",
+   "contributionCount": 9
+  },
+  {
+   "date": "2026-10-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-21",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-10-22",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-23",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-10-24",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-10-25",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-26",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-10-27",
+   "contributionCount": 11
+  },
+  {
+   "date": "2026-10-28",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-10-29",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-30",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-10-31",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-01",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-02",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-11-03",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-11-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-11-05",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-06",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-07",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-08",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-09",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-10",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-11",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-12",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-11-13",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-11-14",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-15",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-16",
+   "contributionCount": 6
+  },
+  {
+   "date": "2026-11-17",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-11-18",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-11-19",
+   "contributionCount": 15
+  },
+  {
+   "date": "2026-11-20",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-11-21",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-22",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-23",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-11-24",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-11-25",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-26",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-11-27",
+   "contributionCount": 10
+  },
+  {
+   "date": "2026-11-28",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-11-29",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-11-30",
+   "contributionCount": 5
+  },
+  {
+   "date": "2026-12-01",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-02",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-03",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-12-04",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-12-05",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-06",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-12-07",
+   "contributionCount": 4
+  },
+  {
+   "date": "2026-12-08",
+   "contributionCount": 8
+  },
+  {
+   "date": "2026-12-09",
+   "contributionCount": 1
+  },
+  {
+   "date": "2026-12-10",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-11",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-12",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-12-13",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-12-14",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-12-15",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-16",
+   "contributionCount": 3
+  },
+  {
+   "date": "2026-12-17",
+   "contributionCount": 13
+  },
+  {
+   "date": "2026-12-18",
+   "contributionCount": 2
+  },
+  {
+   "date": "2026-12-19",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-12-20",
+   "contributionCount": 0
+  },
+  {
+   "date": "2026-12-21",
+   "contributionCount": 7
+  },
+  {
+   "date": "2026-12-22",
+   "contributionCount": 16
+  },
+  {
+   "date": "2026-12-23",
+   "contributionCount": 0
+  }
+ ],
+ "weeks": [
+  [
+   0,
+   1,
+   1,
+   0,
+   1,
+   6,
+   0
+  ],
+  [
+   0,
+   2,
+   2,
+   3,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   1,
+   1,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   3,
+   4,
+   7,
+   2,
+   3
+  ],
+  [
+   3,
+   6,
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   5,
+   4,
+   4,
+   0
+  ],
+  [
+   0,
+   1,
+   2,
+   1,
+   3,
+   4,
+   2
+  ],
+  [
+   2,
+   4,
+   3,
+   7,
+   6,
+   4,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   2,
+   3,
+   5,
+   10,
+   6,
+   2
+  ],
+  [
+   2,
+   5,
+   17,
+   1,
+   9,
+   9,
+   0
+  ],
+  [
+   0,
+   10,
+   3,
+   5,
+   2,
+   4,
+   1
+  ],
+  [
+   0,
+   4,
+   8,
+   6,
+   11,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   5,
+   8,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   2,
+   11,
+   11,
+   15,
+   0
+  ],
+  [
+   0,
+   15,
+   15,
+   6,
+   6,
+   5,
+   6
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   7,
+   6,
+   2,
+   1,
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   5,
+   4,
+   3,
+   4,
+   5,
+   0
+  ],
+  [
+   0,
+   0,
+   8,
+   8,
+   2,
+   4,
+   0
+  ],
+  [
+   1,
+   1,
+   3,
+   1,
+   3,
+   5,
+   0
+  ],
+  [
+   6,
+   3,
+   2,
+   3,
+   5,
+   3,
+   1
+  ],
+  [
+   0,
+   2,
+   9,
+   2,
+   6,
+   10,
+   0
+  ],
+  [
+   0,
+   4,
+   6,
+   4,
+   3,
+   4,
+   1
+  ],
+  [
+   3,
+   7,
+   6,
+   16,
+   2,
+   6,
+   0
+  ],
+  [
+   0,
+   9,
+   4,
+   2,
+   2,
+   4,
+   6
+  ],
+  [
+   6,
+   3,
+   5,
+   11,
+   6,
+   2,
+   0
+  ],
+  [
+   3,
+   8,
+   4,
+   2,
+   5,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   2,
+   11,
+   8,
+   3,
+   3
+  ],
+  [
+   69,
+   5,
+   0,
+   11,
+   9,
+   3,
+   0
+  ],
+  [
+   5,
+   10,
+   8,
+   6,
+   1,
+   6,
+   0
+  ],
+  [
+   4,
+   15,
+   1,
+   2,
+   4,
+   5,
+   16
+  ],
+  [
+   4,
+   3,
+   11,
+   10,
+   8,
+   5,
+   0
+  ],
+  [
+   1,
+   5,
+   4,
+   3,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   3,
+   5,
+   14,
+   4,
+   2,
+   0
+  ],
+  [
+   0,
+   3,
+   11,
+   12,
+   11,
+   6,
+   0
+  ],
+  [
+   0,
+   4,
+   6,
+   4,
+   4,
+   9,
+   0
+  ],
+  [
+   0,
+   3,
+   0,
+   2,
+   2,
+   4,
+   0
+  ],
+  [
+   0,
+   7,
+   5,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   5,
+   0,
+   3,
+   0,
+   0
+  ],
+  [
+   0,
+   10,
+   1,
+   7,
+   5,
+   5,
+   0
+  ],
+  [
+   1,
+   3,
+   0,
+   4,
+   1,
+   5,
+   0
+  ],
+  [
+   0,
+   9,
+   0,
+   2,
+   1,
+   4,
+   0
+  ],
+  [
+   5,
+   1,
+   11,
+   3,
+   5,
+   5,
+   0
+  ],
+  [
+   0,
+   6,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   4,
+   4,
+   0
+  ],
+  [
+   0,
+   6,
+   3,
+   1,
+   15,
+   3,
+   0
+  ],
+  [
+   0,
+   4,
+   3,
+   0,
+   4,
+   10,
+   0
+  ],
+  [
+   1,
+   5,
+   2,
+   2,
+   0,
+   1,
+   2
+  ],
+  [
+   0,
+   4,
+   8,
+   1,
+   2,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   3,
+   13,
+   2,
+   0
+  ],
+  [
+   0,
+   7,
+   16,
+   0
+  ]
+ ],
+ "prs": [
+  {
+   "title": "fix(gupshup): authorize v1 msg API with the universal token instead of the app API key",
+   "url": "https://github.com/glific/glific/pull/6446",
+   "mergedAt": "2026-12-22T17:32:20Z",
+   "additions": 58,
+   "deletions": 46,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(gcs): Remove bucket logging functionality and related code",
+   "url": "https://github.com/glific/glific/pull/6444",
+   "mergedAt": "2026-12-22T15:43:02Z",
+   "additions": 27,
+   "deletions": 131,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(settings): Staff, Web channel, Flows and integrations in Settings",
+   "url": "https://github.com/glific/glific-console/pull/34",
+   "mergedAt": "2026-12-22T14:53:32Z",
+   "additions": 4613,
+   "deletions": 62,
+   "repo": "glific/glific-console",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Revert \"fix(gupshup): authorize v1 msg API with the universal token instead of the app API key\"",
+   "url": "https://github.com/glific/glific/pull/6443",
+   "mergedAt": "2026-12-22T12:22:07Z",
+   "additions": 46,
+   "deletions": 58,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(gupshup): authorize v1 msg API with the universal token instead of the app API key",
+   "url": "https://github.com/glific/glific/pull/6438",
+   "mergedAt": "2026-12-22T10:47:57Z",
+   "additions": 58,
+   "deletions": 46,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: allow editing Gupshup credentials after they are saved",
+   "url": "https://github.com/glific/glific-frontend/pull/4255",
+   "mergedAt": "2026-12-21T13:21:33Z",
+   "additions": 69,
+   "deletions": 24,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: remove redundant sysctl command in E2E workflows",
+   "url": "https://github.com/glific/glific-frontend/pull/4253",
+   "mergedAt": "2026-12-17T10:17:40Z",
+   "additions": 0,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(workflow): remove redundant sysctl command in Cypress setup",
+   "url": "https://github.com/glific/glific/pull/6398",
+   "mergedAt": "2026-12-17T10:14:36Z",
+   "additions": 0,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(gupshup): mint universal app tokens for partner app calls",
+   "url": "https://github.com/glific/glific/pull/6328",
+   "mergedAt": "2026-12-17T09:26:02Z",
+   "additions": 473,
+   "deletions": 20,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(rate-limit): tag rate_limit_exceeded metric with organization_id",
+   "url": "https://github.com/glific/glific/pull/6400",
+   "mergedAt": "2026-12-17T09:22:31Z",
+   "additions": 55,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: bump Elixir/OTP in E2E workflows to match backend requirement",
+   "url": "https://github.com/glific/glific-frontend/pull/4252",
+   "mergedAt": "2026-12-17T07:55:59Z",
+   "additions": 4,
+   "deletions": 4,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(settings): my account page and integration settings",
+   "url": "https://github.com/glific/glific-console/pull/29",
+   "mergedAt": "2026-12-17T07:04:16Z",
+   "additions": 1723,
+   "deletions": 26,
+   "repo": "glific/glific-console",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(settings): add organisation settings page",
+   "url": "https://github.com/glific/glific-console/pull/21",
+   "mergedAt": "2026-12-16T04:53:31Z",
+   "additions": 1574,
+   "deletions": 88,
+   "repo": "glific/glific-console",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: rate-limit password sign-in and basic-auth pages",
+   "url": "https://github.com/glific/glific/pull/6351",
+   "mergedAt": "2026-12-15T10:19:37Z",
+   "additions": 228,
+   "deletions": 9,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "ci: use oban.pro hex repo URL so the backend builds for E2E",
+   "url": "https://github.com/glific/glific-console/pull/23",
+   "mergedAt": "2026-12-08T08:37:50Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-console",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(maytapi): save message-format poll votes with voters",
+   "url": "https://github.com/glific/glific/pull/6305",
+   "mergedAt": "2026-12-08T04:13:06Z",
+   "additions": 980,
+   "deletions": 41,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(maytapi): handle reactions delivered as message events",
+   "url": "https://github.com/glific/glific/pull/6234",
+   "mergedAt": "2026-11-30T09:38:30Z",
+   "additions": 1124,
+   "deletions": 46,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(logging): tag org_id on error logs from spawned tasks and count errors per org",
+   "url": "https://github.com/glific/glific/pull/6171",
+   "mergedAt": "2026-11-30T07:18:55Z",
+   "additions": 508,
+   "deletions": 40,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(gcs): sync WhatsApp group media with its type and sender contact",
+   "url": "https://github.com/glific/glific/pull/6286",
+   "mergedAt": "2026-11-30T04:23:37Z",
+   "additions": 48,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: remove Cloudflare tunnel from sharded e2e run",
+   "url": "https://github.com/glific/glific-frontend/pull/4235",
+   "mergedAt": "2026-11-29T13:56:55Z",
+   "additions": 3,
+   "deletions": 12,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "chore(ci): hide the Oban Pro key from Gigalixir build logs",
+   "url": "https://github.com/glific/glific/pull/6287",
+   "mergedAt": "2026-11-27T08:48:07Z",
+   "additions": 9,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(flows): support has_text case and stop unsupported case types from crashing MessageWorker",
+   "url": "https://github.com/glific/glific/pull/6285",
+   "mergedAt": "2026-11-27T06:58:32Z",
+   "additions": 23,
+   "deletions": 8,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(filesearch-gpt): add validation for empty or whitespace-only que…",
+   "url": "https://github.com/glific/glific/pull/6274",
+   "mergedAt": "2026-11-26T05:33:36Z",
+   "additions": 42,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore(ci): remove Cloudflare tunnel from backend Cypress run",
+   "url": "https://github.com/glific/glific/pull/6272",
+   "mergedAt": "2026-11-26T04:47:17Z",
+   "additions": 3,
+   "deletions": 57,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(gcs): follow provider redirects when downloading media for GCS sync",
+   "url": "https://github.com/glific/glific/pull/6250",
+   "mergedAt": "2026-11-24T09:02:33Z",
+   "additions": 26,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: stop Cypress failing when the frontend dev server doesn't start",
+   "url": "https://github.com/glific/glific-frontend/pull/4231",
+   "mergedAt": "2026-11-24T03:54:06Z",
+   "additions": 37,
+   "deletions": 7,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(ci): stop Cypress failing when the frontend dev server doesn't start",
+   "url": "https://github.com/glific/glific/pull/6236",
+   "mergedAt": "2026-11-23T05:44:54Z",
+   "additions": 11,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore(ci): add concurrency settings for staging deploys",
+   "url": "https://github.com/glific/glific/pull/6225",
+   "mergedAt": "2026-11-20T04:00:31Z",
+   "additions": 4,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "  fix(ai): keep multibyte characters whole when masking Langfuse traces",
+   "url": "https://github.com/glific/glific/pull/6109",
+   "mergedAt": "2026-11-18T12:09:55Z",
+   "additions": 28,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(kaapi): normalize TTS language to BCP-47 and send google-native as google",
+   "url": "https://github.com/glific/glific/pull/6091",
+   "mergedAt": "2026-11-17T07:41:59Z",
+   "additions": 84,
+   "deletions": 10,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: point KAAPI_ENDPOINT in .env.dev.txt to the Kaapi staging URL",
+   "url": "https://github.com/glific/glific/pull/6189",
+   "mergedAt": "2026-11-17T02:42:22Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(tts): stop overriding ElevenLabs model with Gemini default in Kaapi TTS",
+   "url": "https://github.com/glific/glific/pull/6185",
+   "mergedAt": "2026-11-16T08:36:40Z",
+   "additions": 73,
+   "deletions": 8,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": " fix(audit): stamp organization_id on versions written from background processes",
+   "url": "https://github.com/glific/glific/pull/6087",
+   "mergedAt": "2026-11-04T10:52:09Z",
+   "additions": 78,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(bigquery): point permission-denied error to the current BigQuery setup docs page",
+   "url": "https://github.com/glific/glific/pull/6106",
+   "mergedAt": "2026-11-03T07:15:24Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(webhooks): drop async webhook callbacks that arrive after the flow timed out",
+   "url": "https://github.com/glific/glific/pull/6089",
+   "mergedAt": "2026-11-02T12:13:52Z",
+   "additions": 113,
+   "deletions": 11,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(kaapi):  send a name on create-collection so retries can't create duplicate collections",
+   "url": "https://github.com/glific/glific/pull/6081",
+   "mergedAt": "2026-10-29T12:20:49Z",
+   "additions": 29,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: update @glific/flow-editor version to 1.43.0-20",
+   "url": "https://github.com/glific/glific-frontend/pull/4216",
+   "mergedAt": "2026-10-29T09:42:55Z",
+   "additions": 5,
+   "deletions": 5,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: serve simulator sample media from the app instead of buildquickbots.com",
+   "url": "https://github.com/glific/glific-frontend/pull/4218",
+   "mergedAt": "2026-10-29T06:53:57Z",
+   "additions": 40,
+   "deletions": 31,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Update Contact Fields: explicit add-row button, removable rows and inline errors",
+   "url": "https://github.com/glific/floweditor/pull/229",
+   "mergedAt": "2026-10-28T04:54:59Z",
+   "additions": 456,
+   "deletions": 316,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(api-client): add recv_timeout option to create_collection API call",
+   "url": "https://github.com/glific/glific/pull/6058",
+   "mergedAt": "2026-10-27T13:15:02Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "docs(certificates): clarify slide URL requirements and add storage quota troubleshooting",
+   "url": "https://github.com/glific/docs/pull/690",
+   "mergedAt": "2026-10-27T07:00:42Z",
+   "additions": 18,
+   "deletions": 7,
+   "repo": "glific/docs",
+   "lang": "JavaScript",
+   "color": "#f1e05a"
+  },
+  {
+   "title": "chore: remove Netlify deploy workflow",
+   "url": "https://github.com/glific/glific-frontend/pull/4214",
+   "mergedAt": "2026-10-27T05:03:19Z",
+   "additions": 1,
+   "deletions": 37,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(erase): index unindexed ON DELETE CASCADE foreign keys so org data erase doesn't time out",
+   "url": "https://github.com/glific/glific/pull/5908",
+   "mergedAt": "2026-10-23T08:35:14Z",
+   "additions": 20,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: accept all Google Slides slide IDs in the template URL",
+   "url": "https://github.com/glific/glific-frontend/pull/4207",
+   "mergedAt": "2026-10-19T12:19:17Z",
+   "additions": 54,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(certificates): accept Google Slides slide IDs that don't start with \"g\"",
+   "url": "https://github.com/glific/glific/pull/5900",
+   "mergedAt": "2026-10-19T12:17:31Z",
+   "additions": 51,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(ops): purge audit versions older than the retention window",
+   "url": "https://github.com/glific/glific/pull/5796",
+   "mergedAt": "2026-10-14T05:32:47Z",
+   "additions": 519,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: bump version via a release bot so releases work without admin access",
+   "url": "https://github.com/glific/glific-frontend/pull/4197",
+   "mergedAt": "2026-10-12T11:07:34Z",
+   "additions": 102,
+   "deletions": 105,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(infra): retry Gigalixir resize on server errors and log the response",
+   "url": "https://github.com/glific/glific/pull/5855",
+   "mergedAt": "2026-10-12T04:38:00Z",
+   "additions": 77,
+   "deletions": 8,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(onboard): remove ERP dependency from organization setup process",
+   "url": "https://github.com/glific/glific/pull/5850",
+   "mergedAt": "2026-10-08T11:00:10Z",
+   "additions": 40,
+   "deletions": 23,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(release): auto-merge version bump PRs so releases work without admin access",
+   "url": "https://github.com/glific/glific/pull/5847",
+   "mergedAt": "2026-10-08T10:42:18Z",
+   "additions": 102,
+   "deletions": 105,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(flows): stop publishFlow returning 500 when a flow has dangling nodes",
+   "url": "https://github.com/glific/glific/pull/5843",
+   "mergedAt": "2026-10-07T11:10:44Z",
+   "additions": 35,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(infra): add Cloud Build configuration for Gigalixir resize jobs",
+   "url": "https://github.com/glific/glific/pull/5818",
+   "mergedAt": "2026-10-06T12:01:36Z",
+   "additions": 54,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 6.18.9 to 6.18.10",
+   "url": "https://github.com/glific/glific-frontend/pull/4193",
+   "mergedAt": "2026-10-05T16:23:57Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.13.3 to 8.13.4",
+   "url": "https://github.com/glific/glific/pull/5831",
+   "mergedAt": "2026-10-05T16:14:23Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(interactive): trim dynamic option titles to WhatsApp's list and button limits",
+   "url": "https://github.com/glific/glific/pull/5829",
+   "mergedAt": "2026-10-05T12:59:56Z",
+   "additions": 39,
+   "deletions": 10,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: keep the opened version's knowledge base on prompt-only saves",
+   "url": "https://github.com/glific/glific-frontend/pull/4192",
+   "mergedAt": "2026-10-05T12:04:29Z",
+   "additions": 49,
+   "deletions": 3,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(infra): scheduled Gigalixir resize job for Cloud Run",
+   "url": "https://github.com/glific/glific/pull/5817",
+   "mergedAt": "2026-10-01T08:30:53Z",
+   "additions": 253,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: update @glific/flow-editor to version 1.43.0-19",
+   "url": "https://github.com/glific/glific-frontend/pull/4189",
+   "mergedAt": "2026-09-29T11:03:07Z",
+   "additions": 5,
+   "deletions": 5,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version to 1.43.0-19",
+   "url": "https://github.com/glific/floweditor/pull/228",
+   "mergedAt": "2026-09-29T10:47:07Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Fix: result dropdown is empty until the form re-renders on the Save Flow Result nodes",
+   "url": "https://github.com/glific/floweditor/pull/227",
+   "mergedAt": "2026-09-29T10:41:10Z",
+   "additions": 62,
+   "deletions": 27,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "  refactor: parameterize Maytapi  paths for AppSignal grouping",
+   "url": "https://github.com/glific/glific/pull/5641",
+   "mergedAt": "2026-09-29T04:07:47Z",
+   "additions": 61,
+   "deletions": 44,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Fix CI hang: organization cache locks when a Cachex fallback dies",
+   "url": "https://github.com/glific/glific/pull/5801",
+   "mergedAt": "2026-09-29T03:11:20Z",
+   "additions": 53,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 6.18.6 to 6.18.7",
+   "url": "https://github.com/glific/glific-frontend/pull/4188",
+   "mergedAt": "2026-09-22T15:55:57Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.12.9 to 8.13.0",
+   "url": "https://github.com/glific/glific/pull/5795",
+   "mergedAt": "2026-09-22T15:40:29Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(flows): save multiple flow results from a single node",
+   "url": "https://github.com/glific/glific/pull/5792",
+   "mergedAt": "2026-09-21T12:42:56Z",
+   "additions": 334,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: expose bulkResultUpdateEnabled and gate the Save Flow Results node",
+   "url": "https://github.com/glific/glific-frontend/pull/4187",
+   "mergedAt": "2026-09-21T12:42:25Z",
+   "additions": 12,
+   "deletions": 6,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Feature: Save Multiple Flow Results node for saving several results at once",
+   "url": "https://github.com/glific/floweditor/pull/226",
+   "mergedAt": "2026-09-21T12:34:35Z",
+   "additions": 1687,
+   "deletions": 11,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(flows): update multiple contact fields from a single node",
+   "url": "https://github.com/glific/glific/pull/5786",
+   "mergedAt": "2026-09-18T09:16:59Z",
+   "additions": 609,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: gate the Update Multiple Contact Fields node behind a feature flag",
+   "url": "https://github.com/glific/glific-frontend/pull/4184",
+   "mergedAt": "2026-09-18T09:10:38Z",
+   "additions": 12,
+   "deletions": 6,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 1.43.0-15 to 1.43.0-16",
+   "url": "https://github.com/glific/floweditor/pull/223",
+   "mergedAt": "2026-09-18T09:02:38Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": " Feature: Update Contact Fields node for bulk contact field updates",
+   "url": "https://github.com/glific/floweditor/pull/222",
+   "mergedAt": "2026-09-18T09:00:45Z",
+   "additions": 1615,
+   "deletions": 1,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Revert \"feat(ops): purge audit versions older than the retention window\"",
+   "url": "https://github.com/glific/glific/pull/5773",
+   "mergedAt": "2026-09-14T12:50:08Z",
+   "additions": 4,
+   "deletions": 302,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(ops): purge audit versions older than the retention window",
+   "url": "https://github.com/glific/glific/pull/5760",
+   "mergedAt": "2026-09-11T16:16:58Z",
+   "additions": 302,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(assistants): drop csv from knowledge base supported file extensions",
+   "url": "https://github.com/glific/glific/pull/5770",
+   "mergedAt": "2026-09-11T09:32:42Z",
+   "additions": 6,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "refactor: update PR fetching logic to include only unapproved PRs ",
+   "url": "https://github.com/glific/scrum-master/pull/8",
+   "mergedAt": "2026-09-11T08:35:42Z",
+   "additions": 221,
+   "deletions": 48,
+   "repo": "glific/scrum-master",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": "fix(whatsapp forms): download form media via Gupshup file manager, never retry failures",
+   "url": "https://github.com/glific/glific/pull/5724",
+   "mergedAt": "2026-09-11T07:14:03Z",
+   "additions": 309,
+   "deletions": 35,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": " fix(router): log identifiers instead of the whole flow context on invalid results key",
+   "url": "https://github.com/glific/glific/pull/5753",
+   "mergedAt": "2026-09-10T08:41:08Z",
+   "additions": 4,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Refactor: Remove ImportWorker and the contact_import queue",
+   "url": "https://github.com/glific/glific/pull/5732",
+   "mergedAt": "2026-09-09T04:45:24Z",
+   "additions": 9,
+   "deletions": 335,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(bigquery): log the BigQuery error reason instead of the full Tesla.Env",
+   "url": "https://github.com/glific/glific/pull/5700",
+   "mergedAt": "2026-09-07T10:57:39Z",
+   "additions": 243,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Revert \"Revert \"fix(templates): translate HSM drafts using actual locales instead of hardcoded English/label\"\"",
+   "url": "https://github.com/glific/glific/pull/5691",
+   "mergedAt": "2026-09-04T11:24:47Z",
+   "additions": 247,
+   "deletions": 34,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 8.12.3 to 8.12.4",
+   "url": "https://github.com/glific/glific/pull/5696",
+   "mergedAt": "2026-09-03T16:41:40Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feet: Partition the gupshup outbound queue by organization",
+   "url": "https://github.com/glific/glific/pull/5689",
+   "mergedAt": "2026-09-03T07:38:13Z",
+   "additions": 28,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: bump @glific/flow-editor to 1.43.0-15",
+   "url": "https://github.com/glific/glific-frontend/pull/4165",
+   "mergedAt": "2026-09-02T08:09:40Z",
+   "additions": 5,
+   "deletions": 5,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(templates): translate HSM drafts using actual locales instead of hardcoded English/label",
+   "url": "https://github.com/glific/glific/pull/5548",
+   "mergedAt": "2026-09-02T05:00:42Z",
+   "additions": 247,
+   "deletions": 34,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: HSM status label, button casing, and translation source language",
+   "url": "https://github.com/glific/glific-frontend/pull/4138",
+   "mergedAt": "2026-09-02T04:00:07Z",
+   "additions": 430,
+   "deletions": 279,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 6.18.2 to 6.18.3",
+   "url": "https://github.com/glific/glific-frontend/pull/4163",
+   "mergedAt": "2026-09-01T17:30:55Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.10.3 to 8.11.0",
+   "url": "https://github.com/glific/glific/pull/5674",
+   "mergedAt": "2026-09-01T17:12:05Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "  fix(poolboy): raise message pool overflow/checkout timeout and make them configurable",
+   "url": "https://github.com/glific/glific/pull/5669",
+   "mergedAt": "2026-09-01T17:05:04Z",
+   "additions": 10,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(bigquery): stop the duplicate-removal query from timing out early",
+   "url": "https://github.com/glific/glific/pull/5654",
+   "mergedAt": "2026-09-01T08:19:21Z",
+   "additions": 54,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Fix: paste-while-typing bug and remove copyNodeEnabled feature flag",
+   "url": "https://github.com/glific/floweditor/pull/219",
+   "mergedAt": "2026-09-01T03:15:46Z",
+   "additions": 143,
+   "deletions": 40,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 6.18.1 to 6.18.2",
+   "url": "https://github.com/glific/glific-frontend/pull/4155",
+   "mergedAt": "2026-08-26T16:29:20Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.10.2 to 8.10.3",
+   "url": "https://github.com/glific/glific/pull/5635",
+   "mergedAt": "2026-08-26T16:14:34Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(bigquery): dedupe periodic sync jobs and cap concurrency to one per organization",
+   "url": "https://github.com/glific/glific/pull/5628",
+   "mergedAt": "2026-08-26T10:48:10Z",
+   "additions": 15,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: Remove aiEvaluationsEnabled flag, always show AI toolkit menu",
+   "url": "https://github.com/glific/glific-frontend/pull/4146",
+   "mergedAt": "2026-08-26T10:01:37Z",
+   "additions": 36,
+   "deletions": 58,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(schema): update authorization middleware from staff to manager ",
+   "url": "https://github.com/glific/glific/pull/5614",
+   "mergedAt": "2026-08-26T09:59:10Z",
+   "additions": 30,
+   "deletions": 30,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(migrations): add index on message_broadcast_id in wa_messages table",
+   "url": "https://github.com/glific/glific/pull/5625",
+   "mergedAt": "2026-08-26T06:21:53Z",
+   "additions": 14,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 8.10.1 to 8.10.2",
+   "url": "https://github.com/glific/glific/pull/5626",
+   "mergedAt": "2026-08-26T04:04:52Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(flows): prevent concurrent wakeup_flows/1 runs from processing the same context twice",
+   "url": "https://github.com/glific/glific/pull/5599",
+   "mergedAt": "2026-08-25T16:33:53Z",
+   "additions": 322,
+   "deletions": 13,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "docs: mark repo as archived, tests moved to glific-frontend",
+   "url": "https://github.com/glific/cypress-testing/pull/229",
+   "mergedAt": "2026-08-13T12:40:33Z",
+   "additions": 6,
+   "deletions": 0,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: update production target from 'glific' to 'tides' in deployment",
+   "url": "https://github.com/glific/glific-frontend/pull/4136",
+   "mergedAt": "2026-08-13T11:25:05Z",
+   "additions": 9,
+   "deletions": 11,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "  fix: surface actionable error messages for CSV decode failures",
+   "url": "https://github.com/glific/glific/pull/5540",
+   "mergedAt": "2026-08-13T10:28:06Z",
+   "additions": 73,
+   "deletions": 13,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: Bump version from 6.17.5 to 6.18.0",
+   "url": "https://github.com/glific/glific-frontend/pull/4135",
+   "mergedAt": "2026-08-12T16:34:57Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.9.6 to 8.9.7",
+   "url": "https://github.com/glific/glific/pull/5542",
+   "mergedAt": "2026-08-12T16:09:37Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: Enable template library functionality across HSM components",
+   "url": "https://github.com/glific/glific-frontend/pull/4130",
+   "mergedAt": "2026-08-12T11:27:51Z",
+   "additions": 65,
+   "deletions": 31,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: add template library feature flag and GraphQL support",
+   "url": "https://github.com/glific/glific/pull/5534",
+   "mergedAt": "2026-08-12T09:02:01Z",
+   "additions": 27,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "test: add Cypress e2e coverage for the Template Library modal",
+   "url": "https://github.com/glific/glific-frontend/pull/4129",
+   "mergedAt": "2026-08-12T07:55:46Z",
+   "additions": 352,
+   "deletions": 0,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "docs: add Template Library documentation to HSM Templates",
+   "url": "https://github.com/glific/docs/pull/670",
+   "mergedAt": "2026-08-11T09:32:55Z",
+   "additions": 36,
+   "deletions": 2,
+   "repo": "glific/docs",
+   "lang": "JavaScript",
+   "color": "#f1e05a"
+  },
+  {
+   "title": "fix: increase CSV escape_max_lines to support long multi-line Golden QA answers",
+   "url": "https://github.com/glific/glific/pull/5532",
+   "mergedAt": "2026-08-11T07:19:08Z",
+   "additions": 50,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": " fix(gupshup): add receive timeout for library template requests and handle timeout errors",
+   "url": "https://github.com/glific/glific/pull/5516",
+   "mergedAt": "2026-08-11T05:26:51Z",
+   "additions": 55,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: Add Template Library Modal for browsing pre-approved WhatsApp template",
+   "url": "https://github.com/glific/glific-frontend/pull/4120",
+   "mergedAt": "2026-08-11T05:02:27Z",
+   "additions": 1498,
+   "deletions": 132,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: pre-select org's default language and other Template Library feedback fixes",
+   "url": "https://github.com/glific/glific-frontend/pull/4123",
+   "mergedAt": "2026-08-11T03:52:32Z",
+   "additions": 304,
+   "deletions": 82,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: Add Gigalixir deployment verification scripts and enhance CI workflow",
+   "url": "https://github.com/glific/glific-frontend/pull/4124",
+   "mergedAt": "2026-08-09T15:47:05Z",
+   "additions": 914,
+   "deletions": 0,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: add Template Library Meta's pre-approved WhatsApp templates via Gupshup",
+   "url": "https://github.com/glific/glific/pull/5487",
+   "mergedAt": "2026-08-06T05:19:39Z",
+   "additions": 656,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "  fix(deploy): robust verification + terser Discord alerts + admin-merge releases",
+   "url": "https://github.com/glific/glific/pull/5500",
+   "mergedAt": "2026-08-05T03:32:50Z",
+   "additions": 57,
+   "deletions": 33,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 8.9.4 to 8.9.5",
+   "url": "https://github.com/glific/glific/pull/5499",
+   "mergedAt": "2026-08-03T17:19:01Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore(scripts): update file permissions for deployment scripts",
+   "url": "https://github.com/glific/glific/pull/5497",
+   "mergedAt": "2026-08-03T16:50:38Z",
+   "additions": 0,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(deploy): verify Gigalixir deploys stay healthy + automate releases",
+   "url": "https://github.com/glific/glific/pull/5471",
+   "mergedAt": "2026-08-03T13:45:51Z",
+   "additions": 890,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: unify template routing to point to the same template page route",
+   "url": "https://github.com/glific/glific-frontend/pull/4111",
+   "mergedAt": "2026-08-03T11:55:11Z",
+   "additions": 105,
+   "deletions": 44,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: add end-to-end tests for HSM Template V2 page",
+   "url": "https://github.com/glific/glific-frontend/pull/4089",
+   "mergedAt": "2026-08-03T10:02:49Z",
+   "additions": 698,
+   "deletions": 0,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: increase wait time in smoke test and refactor smoke test",
+   "url": "https://github.com/glific/glific-frontend/pull/4097",
+   "mergedAt": "2026-08-03T09:47:54Z",
+   "additions": 13,
+   "deletions": 16,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "refactor: enhance phone number authentication process in screenshot",
+   "url": "https://github.com/glific/docs/pull/664",
+   "mergedAt": "2026-08-03T05:59:13Z",
+   "additions": 62,
+   "deletions": 11,
+   "repo": "glific/docs",
+   "lang": "JavaScript",
+   "color": "#f1e05a"
+  },
+  {
+   "title": "fix: update image path references to use relative paths in style guides",
+   "url": "https://github.com/glific/claude-plugins/pull/13",
+   "mergedAt": "2026-08-02T14:22:43Z",
+   "additions": 23,
+   "deletions": 6,
+   "repo": "glific/claude-plugins",
+   "lang": "HTML",
+   "color": "#e34c26"
+  },
+  {
+   "title": "fix: prevent crash when opening AUTHENTICATION/OTP HSM templates",
+   "url": "https://github.com/glific/glific-frontend/pull/4093",
+   "mergedAt": "2026-07-31T09:03:43Z",
+   "additions": 32,
+   "deletions": 15,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(bigquery): include organizations table in data fetch condition",
+   "url": "https://github.com/glific/glific/pull/5472",
+   "mergedAt": "2026-07-30T08:02:31Z",
+   "additions": 17,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix(cypress): move Cypress configuration to frontend and update setup ",
+   "url": "https://github.com/glific/glific/pull/5454",
+   "mergedAt": "2026-07-29T11:16:30Z",
+   "additions": 3,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "refactor: Move cypress to frontend",
+   "url": "https://github.com/glific/glific-frontend/pull/4075",
+   "mergedAt": "2026-07-29T10:16:04Z",
+   "additions": 4697,
+   "deletions": 49,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Refactor: Code quality cleanup — moduledocs + Ecto.Query imports",
+   "url": "https://github.com/glific/glific/pull/5460",
+   "mergedAt": "2026-07-29T06:44:32Z",
+   "additions": 125,
+   "deletions": 169,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: Bump version from 6.17.2 to 6.17.3",
+   "url": "https://github.com/glific/glific-frontend/pull/4085",
+   "mergedAt": "2026-07-28T16:20:19Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.9.3 to 8.9.4",
+   "url": "https://github.com/glific/glific/pull/5463",
+   "mergedAt": "2026-07-28T16:07:57Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": " Fix inaccurate reviewer attribution in PR review reminders",
+   "url": "https://github.com/glific/scrum-master/pull/7",
+   "mergedAt": "2026-07-28T12:31:14Z",
+   "additions": 64,
+   "deletions": 20,
+   "repo": "glific/scrum-master",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": " fix(translate): friendlier, provider-agnostic translation error handling",
+   "url": "https://github.com/glific/glific/pull/5453",
+   "mergedAt": "2026-07-27T16:26:31Z",
+   "additions": 74,
+   "deletions": 17,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: enhance language handling in HSMV2 component and improve their state",
+   "url": "https://github.com/glific/glific-frontend/pull/4074",
+   "mergedAt": "2026-07-27T10:42:49Z",
+   "additions": 128,
+   "deletions": 5,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: group PRs by reviewer and handle unassigned cases in reminders",
+   "url": "https://github.com/glific/scrum-master/pull/6",
+   "mergedAt": "2026-07-27T10:32:25Z",
+   "additions": 55,
+   "deletions": 30,
+   "repo": "glific/scrum-master",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": "fix(documentation): clarify phone number handling and login process ",
+   "url": "https://github.com/glific/claude-plugins/pull/10",
+   "mergedAt": "2026-07-26T15:11:46Z",
+   "additions": 70,
+   "deletions": 36,
+   "repo": "glific/claude-plugins",
+   "lang": "HTML",
+   "color": "#e34c26"
+  },
+  {
+   "title": "feat: enhance write-docs skill and update workflow ",
+   "url": "https://github.com/glific/claude-plugins/pull/9",
+   "mergedAt": "2026-07-26T13:40:15Z",
+   "additions": 150,
+   "deletions": 51,
+   "repo": "glific/claude-plugins",
+   "lang": "HTML",
+   "color": "#e34c26"
+  },
+  {
+   "title": "feat: implement polling for pending templates and update related mocks",
+   "url": "https://github.com/glific/glific-frontend/pull/4070",
+   "mergedAt": "2026-07-24T07:44:02Z",
+   "additions": 110,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(gupshup): add template event controller and status update handling for hsm tempalete",
+   "url": "https://github.com/glific/glific/pull/5432",
+   "mergedAt": "2026-07-23T17:06:04Z",
+   "additions": 211,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: Bump version from 6.17.1 to 6.17.2",
+   "url": "https://github.com/glific/glific-frontend/pull/4069",
+   "mergedAt": "2026-07-23T16:25:20Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.9.2 to 8.9.3",
+   "url": "https://github.com/glific/glific/pull/5438",
+   "mergedAt": "2026-07-23T16:14:02Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add language selection notifications and update translations",
+   "url": "https://github.com/glific/glific-frontend/pull/4068",
+   "mergedAt": "2026-07-23T13:06:52Z",
+   "additions": 67,
+   "deletions": 50,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "chore: Bump version from 6.17.0 to 6.17.1",
+   "url": "https://github.com/glific/glific-frontend/pull/4067",
+   "mergedAt": "2026-07-22T16:32:59Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.9.1 to 8.9.2",
+   "url": "https://github.com/glific/glific/pull/5431",
+   "mergedAt": "2026-07-22T16:21:32Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: surface Google Translate API errors instead of silently saving empty translations",
+   "url": "https://github.com/glific/glific/pull/5412",
+   "mergedAt": "2026-07-22T15:48:41Z",
+   "additions": 544,
+   "deletions": 655,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: improve error handling in FlowTranslation component",
+   "url": "https://github.com/glific/glific-frontend/pull/4059",
+   "mergedAt": "2026-07-22T15:48:11Z",
+   "additions": 37,
+   "deletions": 3,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: feedback for hsm phase 1",
+   "url": "https://github.com/glific/glific-frontend/pull/4060",
+   "mergedAt": "2026-07-22T14:20:05Z",
+   "additions": 1034,
+   "deletions": 193,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: add Auto-translate to HSM v2 \"Add Language\" flow",
+   "url": "https://github.com/glific/glific-frontend/pull/4061",
+   "mergedAt": "2026-07-20T09:18:13Z",
+   "additions": 860,
+   "deletions": 54,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": " feat: add translateSessionTemplate mutation for HSM templates",
+   "url": "https://github.com/glific/glific/pull/5413",
+   "mergedAt": "2026-07-20T09:04:53Z",
+   "additions": 124,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add feature flag support for HSM Templates routing ",
+   "url": "https://github.com/glific/glific-frontend/pull/4057",
+   "mergedAt": "2026-07-20T07:38:16Z",
+   "additions": 28,
+   "deletions": 3,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "[HSM revamp]: add template v2 flag and related functionality",
+   "url": "https://github.com/glific/glific/pull/5398",
+   "mergedAt": "2026-07-20T07:38:04Z",
+   "additions": 29,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "refactor: create hsm new page",
+   "url": "https://github.com/glific/glific-frontend/pull/4037",
+   "mergedAt": "2026-07-16T11:05:45Z",
+   "additions": 4232,
+   "deletions": 385,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": " feat: auto-generate HSM label from shortcode and language",
+   "url": "https://github.com/glific/glific/pull/5349",
+   "mergedAt": "2026-07-16T10:52:27Z",
+   "additions": 233,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: Implement language version management ",
+   "url": "https://github.com/glific/glific-frontend/pull/4055",
+   "mergedAt": "2026-07-16T10:24:53Z",
+   "additions": 1224,
+   "deletions": 146,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat(documentation): add write-docs skill and enhance documentation ",
+   "url": "https://github.com/glific/claude-plugins/pull/7",
+   "mergedAt": "2026-07-16T05:09:37Z",
+   "additions": 64,
+   "deletions": 38,
+   "repo": "glific/claude-plugins",
+   "lang": "HTML",
+   "color": "#e34c26"
+  },
+  {
+   "title": "feat(documentation): update setup instructions for screenshot capture",
+   "url": "https://github.com/glific/claude-plugins/pull/6",
+   "mergedAt": "2026-07-15T05:23:54Z",
+   "additions": 50,
+   "deletions": 19,
+   "repo": "glific/claude-plugins",
+   "lang": "HTML",
+   "color": "#e34c26"
+  },
+  {
+   "title": "feat(documentation): Auto doc creation ",
+   "url": "https://github.com/glific/claude-plugins/pull/5",
+   "mergedAt": "2026-07-15T04:20:33Z",
+   "additions": 686,
+   "deletions": 7,
+   "repo": "glific/claude-plugins",
+   "lang": "HTML",
+   "color": "#e34c26"
+  },
+  {
+   "title": "fix: remove unused fetchStarterMessage call causing ticket-close crashes",
+   "url": "https://github.com/glific/discord-ai-bot/pull/44",
+   "mergedAt": "2026-07-13T14:34:07Z",
+   "additions": 0,
+   "deletions": 1,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: Refactor HSM list page",
+   "url": "https://github.com/glific/glific-frontend/pull/4021",
+   "mergedAt": "2026-07-08T07:22:23Z",
+   "additions": 1223,
+   "deletions": 1288,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: update loadFlowEditor to use nullish coalescing for readOnly mode",
+   "url": "https://github.com/glific/glific-frontend/pull/4033",
+   "mergedAt": "2026-07-07T04:41:51Z",
+   "additions": 92,
+   "deletions": 12,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: update PR review reminder time and improve message formatting",
+   "url": "https://github.com/glific/scrum-master/pull/5",
+   "mergedAt": "2026-07-06T10:24:02Z",
+   "additions": 41,
+   "deletions": 19,
+   "repo": "glific/scrum-master",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": "refactor: Assistants module remove legacy components and styles",
+   "url": "https://github.com/glific/glific-frontend/pull/4028",
+   "mergedAt": "2026-07-02T12:52:04Z",
+   "additions": 4,
+   "deletions": 4333,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "chore: Bump version from 6.15.1 to 6.15.2",
+   "url": "https://github.com/glific/glific-frontend/pull/4026",
+   "mergedAt": "2026-07-01T17:54:01Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: correct ERB syntax in nginx configuration",
+   "url": "https://github.com/glific/glific-frontend/pull/4025",
+   "mergedAt": "2026-07-01T17:47:33Z",
+   "additions": 4,
+   "deletions": 4,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "chore: Bump version from 6.15.0 to 6.15.1",
+   "url": "https://github.com/glific/glific-frontend/pull/4023",
+   "mergedAt": "2026-07-01T16:37:02Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.7.0 to 8.7.1",
+   "url": "https://github.com/glific/glific/pull/5324",
+   "mergedAt": "2026-07-01T16:26:02Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: import flow invalid google sheet",
+   "url": "https://github.com/glific/glific-frontend/pull/4022",
+   "mergedAt": "2026-07-01T15:09:37Z",
+   "additions": 250,
+   "deletions": 85,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(gcs): reduce media sync TTL to 7 days and stop retrying expired media",
+   "url": "https://github.com/glific/glific/pull/5303",
+   "mergedAt": "2026-07-01T15:02:17Z",
+   "additions": 160,
+   "deletions": 52,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add ConfigurePageStub for flow configuration and update routing",
+   "url": "https://github.com/glific/glific-frontend/pull/4006",
+   "mergedAt": "2026-07-01T02:44:04Z",
+   "additions": 16,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(flows): handle invalid Google Sheet URL during flow import",
+   "url": "https://github.com/glific/glific/pull/5299",
+   "mergedAt": "2026-06-30T13:46:37Z",
+   "additions": 222,
+   "deletions": 27,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: warn about invalid Google Sheet nodes in import status",
+   "url": "https://github.com/glific/glific-frontend/pull/4012",
+   "mergedAt": "2026-06-30T13:46:23Z",
+   "additions": 321,
+   "deletions": 46,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix(credo): enforce SafeLog.safe_inspect over raw inspect to prevent log leaks",
+   "url": "https://github.com/glific/glific/pull/5304",
+   "mergedAt": "2026-06-30T11:10:03Z",
+   "additions": 542,
+   "deletions": 314,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: implement media handling for WhatsApp form responses",
+   "url": "https://github.com/glific/glific/pull/5284",
+   "mergedAt": "2026-06-25T15:38:39Z",
+   "additions": 600,
+   "deletions": 15,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 8.6.6 to 8.6.7",
+   "url": "https://github.com/glific/glific/pull/5277",
+   "mergedAt": "2026-06-22T16:31:03Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: Bump version from 6.14.4 to 6.14.5",
+   "url": "https://github.com/glific/glific-frontend/pull/3996",
+   "mergedAt": "2026-06-22T16:10:50Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: Add HSMExpandableTable component and related styles",
+   "url": "https://github.com/glific/glific-frontend/pull/3987",
+   "mergedAt": "2026-06-22T13:45:36Z",
+   "additions": 1955,
+   "deletions": 5,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: add Claude Code documentation skill with Playwright screenshot system",
+   "url": "https://github.com/glific/docs/pull/633",
+   "mergedAt": "2026-06-19T08:48:31Z",
+   "additions": 905,
+   "deletions": 3,
+   "repo": "glific/docs",
+   "lang": "JavaScript",
+   "color": "#f1e05a"
+  },
+  {
+   "title": "Revise installation and deployment steps in README",
+   "url": "https://github.com/glific/docs/pull/527",
+   "mergedAt": "2026-06-19T06:57:45Z",
+   "additions": 13,
+   "deletions": 5,
+   "repo": "glific/docs",
+   "lang": "JavaScript",
+   "color": "#f1e05a"
+  },
+  {
+   "title": "chore: Update package.json",
+   "url": "https://github.com/glific/glific-frontend/pull/3985",
+   "mergedAt": "2026-06-17T16:41:09Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.6.5 to 8.6.6",
+   "url": "https://github.com/glific/glific/pull/5266",
+   "mergedAt": "2026-06-17T16:35:07Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: update @glific/flow-editor to version 1.43.0-12",
+   "url": "https://github.com/glific/glific-frontend/pull/3974",
+   "mergedAt": "2026-06-16T14:36:52Z",
+   "additions": 85,
+   "deletions": 22,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Fix/feedback",
+   "url": "https://github.com/glific/floweditor/pull/215",
+   "mergedAt": "2026-06-16T09:57:09Z",
+   "additions": 202,
+   "deletions": 40,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: add copy node feature flag for flow editor",
+   "url": "https://github.com/glific/glific/pull/5233",
+   "mergedAt": "2026-06-16T09:25:50Z",
+   "additions": 25,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat(product-development): add write-spec skill for PM feature specs",
+   "url": "https://github.com/glific/claude-plugins/pull/1",
+   "mergedAt": "2026-06-16T09:03:34Z",
+   "additions": 215,
+   "deletions": 3,
+   "repo": "glific/claude-plugins",
+   "lang": "HTML",
+   "color": "#e34c26"
+  },
+  {
+   "title": "chore: Bump version from 6.14.2 to 6.14.3",
+   "url": "https://github.com/glific/glific-frontend/pull/3978",
+   "mergedAt": "2026-06-15T00:53:24Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.6.3 to 8.6.4",
+   "url": "https://github.com/glific/glific/pull/5236",
+   "mergedAt": "2026-06-15T00:37:50Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: Hide Phones section in GroupDetails component",
+   "url": "https://github.com/glific/glific-frontend/pull/3976",
+   "mergedAt": "2026-06-14T04:27:45Z",
+   "additions": 7,
+   "deletions": 7,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: update timeout hours for AI evaluations from 6 to 24",
+   "url": "https://github.com/glific/glific/pull/5226",
+   "mergedAt": "2026-06-12T12:36:30Z",
+   "additions": 5,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Build copy-paste UI: icon, toast, and paste handler",
+   "url": "https://github.com/glific/floweditor/pull/210",
+   "mergedAt": "2026-06-11T03:07:57Z",
+   "additions": 305,
+   "deletions": 24,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "[Copy-paste-node]: Implement copy-paste store layer: helpers, thunks, and state",
+   "url": "https://github.com/glific/floweditor/pull/209",
+   "mergedAt": "2026-06-10T14:29:41Z",
+   "additions": 735,
+   "deletions": 6,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: ensure feedback retrieval is awaited and improve error handling …",
+   "url": "https://github.com/glific/discord-ai-bot/pull/42",
+   "mergedAt": "2026-06-09T10:02:36Z",
+   "additions": 16,
+   "deletions": 11,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: :bug: Update PR review reminder schedule to run on weekdays and …",
+   "url": "https://github.com/glific/scrum-master/pull/4",
+   "mergedAt": "2026-06-09T03:06:21Z",
+   "additions": 23,
+   "deletions": 47,
+   "repo": "glific/scrum-master",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": "feat: add CSV download functionality with sorted rows by question_id",
+   "url": "https://github.com/glific/glific-frontend/pull/3967",
+   "mergedAt": "2026-06-08T12:36:52Z",
+   "additions": 59,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: improve error handling in interaction processing and ticket closure",
+   "url": "https://github.com/glific/discord-ai-bot/pull/40",
+   "mergedAt": "2026-06-05T07:45:09Z",
+   "additions": 45,
+   "deletions": 40,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: enforce tag limit for closing tickets to prevent exceeding maximum limit",
+   "url": "https://github.com/glific/discord-ai-bot/pull/39",
+   "mergedAt": "2026-06-05T07:06:31Z",
+   "additions": 8,
+   "deletions": 3,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: enhance error handling for Discord client and interaction replies",
+   "url": "https://github.com/glific/discord-ai-bot/pull/38",
+   "mergedAt": "2026-06-04T05:11:06Z",
+   "additions": 14,
+   "deletions": 5,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: improve error handling and response extraction in OpenAI assistant",
+   "url": "https://github.com/glific/discord-ai-bot/pull/37",
+   "mergedAt": "2026-06-03T18:38:02Z",
+   "additions": 4,
+   "deletions": 2,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.5.7 to 8.5.8",
+   "url": "https://github.com/glific/glific/pull/5174",
+   "mergedAt": "2026-06-02T16:24:54Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 6.13.1 to 6.13.2",
+   "url": "https://github.com/glific/glific-frontend/pull/3962",
+   "mergedAt": "2026-06-02T16:17:11Z",
+   "additions": 2,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: increase recv_timeout for evaluations API call to 15 seconds",
+   "url": "https://github.com/glific/glific/pull/5173",
+   "mergedAt": "2026-06-02T15:32:44Z",
+   "additions": 2,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add IEx helper function  to approve eval access with Langfuse credentials",
+   "url": "https://github.com/glific/glific/pull/5170",
+   "mergedAt": "2026-06-02T08:45:57Z",
+   "additions": 359,
+   "deletions": 64,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add initial Dockerfile for application containerization",
+   "url": "https://github.com/glific/discord-ai-bot/pull/36",
+   "mergedAt": "2026-05-29T17:15:43Z",
+   "additions": 13,
+   "deletions": 0,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "chore: Bump version from 6.13.0 to 6.13.1",
+   "url": "https://github.com/glific/glific-frontend/pull/3958",
+   "mergedAt": "2026-05-28T18:01:49Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: preserve body bold formatting in LIST interactive messages",
+   "url": "https://github.com/glific/glific-frontend/pull/3956",
+   "mergedAt": "2026-05-28T10:22:56Z",
+   "additions": 46,
+   "deletions": 3,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "chore: Update Dependabot configuration for mix and GitHub Actions ",
+   "url": "https://github.com/glific/glific/pull/5135",
+   "mergedAt": "2026-05-25T13:50:14Z",
+   "additions": 35,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: Bump version from 6.12.1 to 6.12.2",
+   "url": "https://github.com/glific/glific-frontend/pull/3947",
+   "mergedAt": "2026-05-22T16:27:06Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: Enhanced YouTube video embedding ",
+   "url": "https://github.com/glific/glific-frontend/pull/3946",
+   "mergedAt": "2026-05-22T10:53:19Z",
+   "additions": 5,
+   "deletions": 4,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: evals feedback 2",
+   "url": "https://github.com/glific/glific-frontend/pull/3945",
+   "mergedAt": "2026-05-21T14:10:06Z",
+   "additions": 112,
+   "deletions": 215,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "minor: fix evals feedback",
+   "url": "https://github.com/glific/glific-frontend/pull/3941",
+   "mergedAt": "2026-05-19T11:10:19Z",
+   "additions": 103,
+   "deletions": 135,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "[Evals]:  AI Evaluations Logging & Metrics",
+   "url": "https://github.com/glific/glific/pull/5108",
+   "mergedAt": "2026-05-19T10:50:54Z",
+   "additions": 101,
+   "deletions": 47,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 6.11.0 to 6.12.0",
+   "url": "https://github.com/glific/glific-frontend/pull/3936",
+   "mergedAt": "2026-05-13T16:04:46Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.5.0 to 8.5.1",
+   "url": "https://github.com/glific/glific/pull/5078",
+   "mergedAt": "2026-05-13T16:02:33Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add unique constraint on AI evaluation name per organization ",
+   "url": "https://github.com/glific/glific/pull/5073",
+   "mergedAt": "2026-05-13T12:34:13Z",
+   "additions": 57,
+   "deletions": 7,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: Add AI Evaluations feature with landing page and access request",
+   "url": "https://github.com/glific/glific-frontend/pull/3932",
+   "mergedAt": "2026-05-13T08:38:29Z",
+   "additions": 1434,
+   "deletions": 43,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: implement organization eval access request feature ",
+   "url": "https://github.com/glific/glific/pull/5066",
+   "mergedAt": "2026-05-13T04:07:48Z",
+   "additions": 298,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add CSV template download functionality and update link to button",
+   "url": "https://github.com/glific/glific-frontend/pull/3934",
+   "mergedAt": "2026-05-12T12:24:04Z",
+   "additions": 69,
+   "deletions": 16,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: Implement safe logging for Google Sheets API errors",
+   "url": "https://github.com/glific/glific/pull/5053",
+   "mergedAt": "2026-05-07T07:47:16Z",
+   "additions": 128,
+   "deletions": 7,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: implement AIEvaluationList component ",
+   "url": "https://github.com/glific/glific-frontend/pull/3924",
+   "mergedAt": "2026-05-07T06:12:28Z",
+   "additions": 951,
+   "deletions": 8,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: Add GraphQL query for fetching evaluation scores ",
+   "url": "https://github.com/glific/glific/pull/5045",
+   "mergedAt": "2026-05-07T06:11:52Z",
+   "additions": 139,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: Add photo upload functionality to Supabase Storage",
+   "url": "https://github.com/himanshudube97/Meethril/pull/16",
+   "mergedAt": "2026-05-03T11:25:18Z",
+   "additions": 6815,
+   "deletions": 1052,
+   "repo": "himanshudube97/Meethril",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "[Evals]: Add cron job to poll and update AI evaluation status/Results",
+   "url": "https://github.com/glific/glific/pull/5016",
+   "mergedAt": "2026-04-29T07:25:01Z",
+   "additions": 512,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Update package.json",
+   "url": "https://github.com/glific/glific-frontend/pull/3916",
+   "mergedAt": "2026-04-27T15:54:39Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.4.8 to 8.4.9",
+   "url": "https://github.com/glific/glific/pull/5013",
+   "mergedAt": "2026-04-27T15:45:21Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "[Evals]: Create evaluation ",
+   "url": "https://github.com/glific/glific-frontend/pull/3844",
+   "mergedAt": "2026-04-27T07:51:57Z",
+   "additions": 522,
+   "deletions": 110,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.4.7 to 8.4.8",
+   "url": "https://github.com/glific/glific/pull/5006",
+   "mergedAt": "2026-04-17T15:37:35Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "feat: add configurable hackney pool size and default pool specification",
+   "url": "https://github.com/glific/glific/pull/5005",
+   "mergedAt": "2026-04-17T13:41:57Z",
+   "additions": 20,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 6.9.7 to 6.9.8",
+   "url": "https://github.com/glific/glific-frontend/pull/3905",
+   "mergedAt": "2026-04-14T16:39:00Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.4.4 to 8.4.5",
+   "url": "https://github.com/glific/glific/pull/4990",
+   "mergedAt": "2026-04-14T16:01:37Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Remove unsupported file extension 'pptx' ",
+   "url": "https://github.com/glific/glific-frontend/pull/3897",
+   "mergedAt": "2026-04-14T10:26:42Z",
+   "additions": 4,
+   "deletions": 3,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: handle nil assistant_id in lookup_kaapi_config ",
+   "url": "https://github.com/glific/glific/pull/4983",
+   "mergedAt": "2026-04-14T08:04:00Z",
+   "additions": 22,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Remove PPTX support from file upload validation to match Kaapi's supported formats",
+   "url": "https://github.com/glific/glific/pull/4984",
+   "mergedAt": "2026-04-13T17:07:52Z",
+   "additions": 0,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 6.9.6 to 6.9.7",
+   "url": "https://github.com/glific/glific-frontend/pull/3898",
+   "mergedAt": "2026-04-13T16:01:42Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.4.3 to 8.4.4",
+   "url": "https://github.com/glific/glific/pull/4986",
+   "mergedAt": "2026-04-13T15:53:17Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: truncate long assistant names in header ",
+   "url": "https://github.com/glific/glific-frontend/pull/3894",
+   "mergedAt": "2026-04-13T03:04:43Z",
+   "additions": 12,
+   "deletions": 0,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "refactor: update status chip rendering logic for version statuses",
+   "url": "https://github.com/glific/glific-frontend/pull/3892",
+   "mergedAt": "2026-04-10T11:02:20Z",
+   "additions": 17,
+   "deletions": 18,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Improve Assistant Form UX and Add Clone Notification Handling",
+   "url": "https://github.com/glific/glific-frontend/pull/3891",
+   "mergedAt": "2026-04-10T10:51:18Z",
+   "additions": 158,
+   "deletions": 25,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: clone status in non legacy assistant ",
+   "url": "https://github.com/glific/glific/pull/4974",
+   "mergedAt": "2026-04-10T10:37:07Z",
+   "additions": 3,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Revert \"Revert \"feat: Inline editing of assistant names in version pa…",
+   "url": "https://github.com/glific/glific-frontend/pull/3889",
+   "mergedAt": "2026-04-10T06:39:31Z",
+   "additions": 306,
+   "deletions": 17,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Revert \"Revert \"feat: Gate new assistant pages behind assistantConfigVersionsEnabled feature flag\"\"",
+   "url": "https://github.com/glific/glific-frontend/pull/3887",
+   "mergedAt": "2026-04-10T06:28:42Z",
+   "additions": 487,
+   "deletions": 151,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Revert \"Fix for assistant prompt not updating after knowledge base update  \"",
+   "url": "https://github.com/glific/glific-frontend/pull/3888",
+   "mergedAt": "2026-04-10T05:55:04Z",
+   "additions": 7,
+   "deletions": 67,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.4.2 to 8.4.3",
+   "url": "https://github.com/glific/glific/pull/4972",
+   "mergedAt": "2026-04-09T16:57:59Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Revert \"feat: Gate new assistant pages behind assistantConfigVersionsEnabled feature flag\"",
+   "url": "https://github.com/glific/glific-frontend/pull/3885",
+   "mergedAt": "2026-04-09T15:35:50Z",
+   "additions": 151,
+   "deletions": 487,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Revert \"feat: Inline editing of assistant names in version page\"",
+   "url": "https://github.com/glific/glific-frontend/pull/3884",
+   "mergedAt": "2026-04-09T15:34:20Z",
+   "additions": 17,
+   "deletions": 306,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: Inline editing of assistant names in version page",
+   "url": "https://github.com/glific/glific-frontend/pull/3882",
+   "mergedAt": "2026-04-09T13:14:56Z",
+   "additions": 306,
+   "deletions": 17,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 6.9.5 to 6.9.6",
+   "url": "https://github.com/glific/glific-frontend/pull/3879",
+   "mergedAt": "2026-04-08T16:45:08Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bump version from 8.4.1 to 8.4.2",
+   "url": "https://github.com/glific/glific/pull/4966",
+   "mergedAt": "2026-04-08T16:36:43Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: legacy clone status logic",
+   "url": "https://github.com/glific/glific/pull/4964",
+   "mergedAt": "2026-04-08T16:31:43Z",
+   "additions": 26,
+   "deletions": 7,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Add Clone button to new Assistant List page ",
+   "url": "https://github.com/glific/glific-frontend/pull/3876",
+   "mergedAt": "2026-04-08T11:55:13Z",
+   "additions": 266,
+   "deletions": 35,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "AI assistant phase 2: Add option to clone non-legacy assistant",
+   "url": "https://github.com/glific/glific/pull/4959",
+   "mergedAt": "2026-04-08T10:57:32Z",
+   "additions": 671,
+   "deletions": 52,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Bump version from 6.9.4 to 6.9.5",
+   "url": "https://github.com/glific/glific-frontend/pull/3866",
+   "mergedAt": "2026-04-02T16:22:08Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": " [Evals]: Add list and count queries for AI evaluations",
+   "url": "https://github.com/glific/glific/pull/4905",
+   "mergedAt": "2026-03-31T04:00:02Z",
+   "additions": 292,
+   "deletions": 47,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": " Add dataset_id to the upload_evaluation response ",
+   "url": "https://github.com/glific/glific/pull/4895",
+   "mergedAt": "2026-03-19T03:02:44Z",
+   "additions": 6,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Evals: Add initial schema for evals",
+   "url": "https://github.com/glific/glific/pull/4891",
+   "mergedAt": "2026-03-19T02:53:42Z",
+   "additions": 199,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "update version",
+   "url": "https://github.com/glific/glific-frontend/pull/3848",
+   "mergedAt": "2026-03-17T17:09:46Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "bump version ",
+   "url": "https://github.com/glific/glific/pull/4893",
+   "mergedAt": "2026-03-17T16:48:43Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Fix: Big Query duplicate issue",
+   "url": "https://github.com/glific/glific/pull/4884",
+   "mergedAt": "2026-03-17T13:31:35Z",
+   "additions": 46,
+   "deletions": 29,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Evals: Add create evaluation mutation for Kaapi AI evaluations   ",
+   "url": "https://github.com/glific/glific/pull/4882",
+   "mergedAt": "2026-03-17T06:36:58Z",
+   "additions": 331,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Implement Google Sheets API Reads Using Service Account Credentials",
+   "url": "https://github.com/glific/glific/pull/4875",
+   "mergedAt": "2026-03-13T10:42:47Z",
+   "additions": 408,
+   "deletions": 20,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Improve AppSignal Tracing",
+   "url": "https://github.com/glific/glific/pull/4869",
+   "mergedAt": "2026-03-11T06:14:13Z",
+   "additions": 28,
+   "deletions": 11,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Updated legacy vector store warning expiration date",
+   "url": "https://github.com/glific/glific-frontend/pull/3832",
+   "mergedAt": "2026-03-09T17:03:43Z",
+   "additions": 4,
+   "deletions": 4,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix number/passcode data relay in Flow JSON",
+   "url": "https://github.com/glific/glific-frontend/pull/3831",
+   "mergedAt": "2026-03-09T13:12:05Z",
+   "additions": 57,
+   "deletions": 27,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: enhance model value handling in CreateAssistant component",
+   "url": "https://github.com/glific/glific-frontend/pull/3824",
+   "mergedAt": "2026-03-09T09:29:20Z",
+   "additions": 27,
+   "deletions": 4,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: handle errors in assistant creation process",
+   "url": "https://github.com/glific/glific-frontend/pull/3828",
+   "mergedAt": "2026-03-09T09:19:51Z",
+   "additions": 8,
+   "deletions": 0,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Use inspect for error message in Google Sheets failure notification",
+   "url": "https://github.com/glific/glific/pull/4817",
+   "mergedAt": "2026-03-06T05:33:58Z",
+   "additions": 215,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs: Refactor Update Absinthe Mutation Return Types",
+   "url": "https://github.com/glific/glific/pull/4798",
+   "mergedAt": "2026-03-05T11:51:30Z",
+   "additions": 39,
+   "deletions": 89,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Optimize Cypress",
+   "url": "https://github.com/glific/glific-frontend/pull/3756",
+   "mergedAt": "2026-03-05T11:29:32Z",
+   "additions": 1103,
+   "deletions": 39,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Optimize cypress",
+   "url": "https://github.com/glific/cypress-testing/pull/209",
+   "mergedAt": "2026-03-05T11:01:52Z",
+   "additions": 1749,
+   "deletions": 26,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "hardcode assistant model options in frontend ",
+   "url": "https://github.com/glific/glific-frontend/pull/3802",
+   "mergedAt": "2026-03-05T10:31:02Z",
+   "additions": 18,
+   "deletions": 46,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": " Add file size to upload file mutation response",
+   "url": "https://github.com/glific/glific-frontend/pull/3799",
+   "mergedAt": "2026-03-03T16:34:24Z",
+   "additions": 7,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Add file size tracking to assistant uploads and GraphQL schema",
+   "url": "https://github.com/glific/glific/pull/4834",
+   "mergedAt": "2026-03-03T16:13:14Z",
+   "additions": 21,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs: Add Metrics Tracking for Assistant Operations",
+   "url": "https://github.com/glific/glific/pull/4820",
+   "mergedAt": "2026-03-03T10:13:01Z",
+   "additions": 13,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: cypress branch",
+   "url": "https://github.com/glific/glific-frontend/pull/3797",
+   "mergedAt": "2026-03-03T07:43:09Z",
+   "additions": 0,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix: test case",
+   "url": "https://github.com/glific/cypress-testing/pull/215",
+   "mergedAt": "2026-03-03T06:58:47Z",
+   "additions": 171,
+   "deletions": 6,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Create assistant",
+   "url": "https://github.com/glific/cypress-testing/pull/214",
+   "mergedAt": "2026-03-02T04:41:30Z",
+   "additions": 29,
+   "deletions": 16,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Refactor: CONTRIBUTING.md",
+   "url": "https://github.com/glific/glific/pull/4791",
+   "mergedAt": "2026-02-28T04:33:55Z",
+   "additions": 9,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs",
+   "url": "https://github.com/glific/glific-frontend/pull/3760",
+   "mergedAt": "2026-02-26T04:44:48Z",
+   "additions": 676,
+   "deletions": 401,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Unified Apis",
+   "url": "https://github.com/glific/glific/pull/4771",
+   "mergedAt": "2026-02-26T04:42:29Z",
+   "additions": 4450,
+   "deletions": 801,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs: Update an assistant",
+   "url": "https://github.com/glific/glific/pull/4795",
+   "mergedAt": "2026-02-25T18:16:49Z",
+   "additions": 651,
+   "deletions": 86,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "WhatsApp form phase 2",
+   "url": "https://github.com/glific/cypress-testing/pull/210",
+   "mergedAt": "2026-02-25T11:17:58Z",
+   "additions": 18,
+   "deletions": 46,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Whatsapp forms phase 2",
+   "url": "https://github.com/glific/glific-frontend/pull/3698",
+   "mergedAt": "2026-02-25T11:12:04Z",
+   "additions": 6916,
+   "deletions": 463,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Unified APIs: Update assistant show API ",
+   "url": "https://github.com/glific/glific/pull/4750",
+   "mergedAt": "2026-02-21T20:14:08Z",
+   "additions": 403,
+   "deletions": 66,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs: Implement vector store creation timeout and failure cron job ",
+   "url": "https://github.com/glific/glific/pull/4755",
+   "mergedAt": "2026-02-16T10:10:36Z",
+   "additions": 351,
+   "deletions": 23,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: wa form test file",
+   "url": "https://github.com/glific/cypress-testing/pull/203",
+   "mergedAt": "2026-02-12T06:22:17Z",
+   "additions": 19,
+   "deletions": 29,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Unified APIs: Block editing legacy vector stores",
+   "url": "https://github.com/glific/glific-frontend/pull/3758",
+   "mergedAt": "2026-02-11T09:38:24Z",
+   "additions": 91,
+   "deletions": 6,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "whatsApp forms: Update WhatsApp form sync logic to include description in revision updates",
+   "url": "https://github.com/glific/glific/pull/4747",
+   "mergedAt": "2026-02-10T09:59:34Z",
+   "additions": 0,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs",
+   "url": "https://github.com/glific/glific/pull/4727",
+   "mergedAt": "2026-02-04T04:17:30Z",
+   "additions": 1601,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs: Add ExAudit tracking  for Assistant, Assistant Config Version, Knowledge Base Version",
+   "url": "https://github.com/glific/glific/pull/4730",
+   "mergedAt": "2026-01-29T11:16:03Z",
+   "additions": 134,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs: ADD Feature flag for unified api",
+   "url": "https://github.com/glific/glific/pull/4725",
+   "mergedAt": "2026-01-29T11:01:09Z",
+   "additions": 22,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "WhatsApp Form phase 2:  Implement cleanup for old WhatsApp form revisions",
+   "url": "https://github.com/glific/glific/pull/4674",
+   "mergedAt": "2026-01-28T09:30:40Z",
+   "additions": 109,
+   "deletions": 6,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Unified APIs: Setup Ecto schemas and migrations for Unified Assistant API",
+   "url": "https://github.com/glific/glific/pull/4716",
+   "mergedAt": "2026-01-28T02:55:08Z",
+   "additions": 953,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: codcay for banner",
+   "url": "https://github.com/glific/glific-frontend/pull/3735",
+   "mergedAt": "2026-01-19T13:27:11Z",
+   "additions": 2,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Add new banner for accelerator",
+   "url": "https://github.com/glific/glific-frontend/pull/3720",
+   "mergedAt": "2026-01-19T07:08:38Z",
+   "additions": 101,
+   "deletions": 168,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Enable Automatic Deployment to Staging via PR Label",
+   "url": "https://github.com/glific/glific-frontend/pull/3705",
+   "mergedAt": "2026-01-16T11:53:52Z",
+   "additions": 15,
+   "deletions": 7,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "WhatsApp Forms phase 2: Sync WhatsApp Forms from Business Manager to Glific",
+   "url": "https://github.com/glific/glific/pull/4641",
+   "mergedAt": "2026-01-16T10:11:14Z",
+   "additions": 493,
+   "deletions": 14,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Fix: WhatsApp Forms Cypress tests after icon updates and conditional rendering changes",
+   "url": "https://github.com/glific/cypress-testing/pull/200",
+   "mergedAt": "2026-01-16T08:52:26Z",
+   "additions": 2,
+   "deletions": 2,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "WhatsApp Form Phase 2:  UI Fixes: View Icon, Edit Restrictions, and Pagination",
+   "url": "https://github.com/glific/glific-frontend/pull/3696",
+   "mergedAt": "2026-01-16T08:52:07Z",
+   "additions": 227,
+   "deletions": 98,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Add more than one url  button in call-to-actions in HSM",
+   "url": "https://github.com/glific/glific-frontend/pull/3679",
+   "mergedAt": "2026-01-14T02:53:25Z",
+   "additions": 156,
+   "deletions": 51,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "WhatsApp From:  Add Sync Button on WhatsApp Forms List Page",
+   "url": "https://github.com/glific/glific-frontend/pull/3683",
+   "mergedAt": "2026-01-05T18:57:08Z",
+   "additions": 138,
+   "deletions": 13,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "feat: add call and wait function",
+   "url": "https://github.com/glific/glific/pull/4656",
+   "mergedAt": "2025-12-18T15:42:37Z",
+   "additions": 7,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "WhatsApp Forms: Display Google Sheet Link in WhatsApp Forms List UI ",
+   "url": "https://github.com/glific/glific-frontend/pull/3695",
+   "mergedAt": "2025-12-18T12:41:24Z",
+   "additions": 116,
+   "deletions": 9,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Fix: Expression value not being saved in Wait for Response node",
+   "url": "https://github.com/glific/floweditor/pull/190",
+   "mergedAt": "2025-12-15T02:57:43Z",
+   "additions": 7,
+   "deletions": 1,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Support for More Than 3 Quick Reply Buttons in HSM Templates",
+   "url": "https://github.com/glific/docs/pull/526",
+   "mergedAt": "2025-12-10T13:42:10Z",
+   "additions": 66,
+   "deletions": 61,
+   "repo": "glific/docs",
+   "lang": "JavaScript",
+   "color": "#f1e05a"
+  },
+  {
+   "title": "Refactor: cypress file",
+   "url": "https://github.com/glific/glific-frontend/pull/3675",
+   "mergedAt": "2025-12-08T10:48:35Z",
+   "additions": 0,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bug Bash",
+   "url": "https://github.com/glific/glific-frontend/pull/3674",
+   "mergedAt": "2025-12-03T06:54:50Z",
+   "additions": 510,
+   "deletions": 386,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Refactor :Button option on triggers page",
+   "url": "https://github.com/glific/glific-frontend/pull/3643",
+   "mergedAt": "2025-12-03T05:34:11Z",
+   "additions": 194,
+   "deletions": 82,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Refactor/webhook json",
+   "url": "https://github.com/glific/glific/pull/4609",
+   "mergedAt": "2025-12-01T16:39:09Z",
+   "additions": 0,
+   "deletions": 8,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "chore: update @glific/flow-editor to version 1.43.0-8",
+   "url": "https://github.com/glific/glific-frontend/pull/3641",
+   "mergedAt": "2025-12-01T10:12:51Z",
+   "additions": 5,
+   "deletions": 5,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Refactor: Webhook function",
+   "url": "https://github.com/glific/floweditor/pull/184",
+   "mergedAt": "2025-11-28T13:04:38Z",
+   "additions": 38,
+   "deletions": 24,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "fix/Button for whatsapp form",
+   "url": "https://github.com/glific/glific-frontend/pull/3661",
+   "mergedAt": "2025-11-28T07:16:38Z",
+   "additions": 15,
+   "deletions": 10,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Feat/Whatsapp forms",
+   "url": "https://github.com/glific/glific/pull/4527",
+   "mergedAt": "2025-11-27T06:35:56Z",
+   "additions": 2870,
+   "deletions": 29,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Upgrade package json",
+   "url": "https://github.com/glific/floweditor/pull/181",
+   "mergedAt": "2025-11-26T03:47:49Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Fix/webhook function",
+   "url": "https://github.com/glific/floweditor/pull/180",
+   "mergedAt": "2025-11-26T03:23:32Z",
+   "additions": 92,
+   "deletions": 104,
+   "repo": "glific/floweditor",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Fix/webhook json",
+   "url": "https://github.com/glific/glific/pull/4597",
+   "mergedAt": "2025-11-25T07:42:21Z",
+   "additions": 10,
+   "deletions": 10,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Refactor/whatsapp form",
+   "url": "https://github.com/glific/glific/pull/4575",
+   "mergedAt": "2025-11-19T09:30:06Z",
+   "additions": 182,
+   "deletions": 34,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "WhatsApp Forms: Add support for creating HSM with WhatsApp Form as a button",
+   "url": "https://github.com/glific/glific/pull/4548",
+   "mergedAt": "2025-11-17T16:48:57Z",
+   "additions": 280,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "WhatsApp Forms: Add UI for listing WhatsApp flows",
+   "url": "https://github.com/glific/glific-frontend/pull/3615",
+   "mergedAt": "2025-11-17T08:10:13Z",
+   "additions": 913,
+   "deletions": 72,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Bug bash master PR (oct 2025) ",
+   "url": "https://github.com/glific/glific/pull/4515",
+   "mergedAt": "2025-11-10T15:53:00Z",
+   "additions": 20,
+   "deletions": 9,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "WhatsApp Forms: Add GraphQL APIs for listing, counting, and fetching forms by ID",
+   "url": "https://github.com/glific/glific/pull/4538",
+   "mergedAt": "2025-11-10T07:10:20Z",
+   "additions": 273,
+   "deletions": 6,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": " Add retry and telemetry to Kaapi API",
+   "url": "https://github.com/glific/glific/pull/4539",
+   "mergedAt": "2025-11-07T10:02:43Z",
+   "additions": 28,
+   "deletions": 31,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Whatsapp forms:Initial setup for WhatsApp Flow and GraphQL APIs for form publish/deactivate",
+   "url": "https://github.com/glific/glific/pull/4526",
+   "mergedAt": "2025-11-05T05:57:37Z",
+   "additions": 492,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: correct naming for the webhook function",
+   "url": "https://github.com/glific/glific/pull/4537",
+   "mergedAt": "2025-11-05T05:31:21Z",
+   "additions": 4,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "fix: Include cypress step in Unit Testing workflow",
+   "url": "https://github.com/glific/glific-frontend/pull/3609",
+   "mergedAt": "2025-11-04T05:42:20Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "JSON for webhook node",
+   "url": "https://github.com/glific/glific/pull/4473",
+   "mergedAt": "2025-10-31T04:50:57Z",
+   "additions": 97,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Refactor: Rename google sheet to consistent case",
+   "url": "https://github.com/glific/glific-frontend/pull/3598",
+   "mergedAt": "2025-10-30T08:00:09Z",
+   "additions": 2,
+   "deletions": 0,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Clean up provider page",
+   "url": "https://github.com/glific/glific/pull/4513",
+   "mergedAt": "2025-10-29T17:15:40Z",
+   "additions": 16,
+   "deletions": 5,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Include code coverage step in Unit Testing workflow",
+   "url": "https://github.com/glific/glific-frontend/pull/3601",
+   "mergedAt": "2025-10-29T15:47:15Z",
+   "additions": 1,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Whatsapp_Forms: Add feature flag for Whatsapp flows",
+   "url": "https://github.com/glific/glific/pull/4504",
+   "mergedAt": "2025-10-28T08:44:00Z",
+   "additions": 40,
+   "deletions": 1,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Add user account deletion note in the popup while deleting a contact",
+   "url": "https://github.com/glific/glific-frontend/pull/3568",
+   "mergedAt": "2025-10-24T15:19:07Z",
+   "additions": 147,
+   "deletions": 17,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Update Start Date/Time When Copying Trigger to Prevent Validation Error",
+   "url": "https://github.com/glific/glific-frontend/pull/3559",
+   "mergedAt": "2025-10-17T02:39:57Z",
+   "additions": 18,
+   "deletions": 8,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Update fetch policy to use default policy 'cache-first' for credential query",
+   "url": "https://github.com/glific/glific-frontend/pull/3564",
+   "mergedAt": "2025-10-16T10:36:29Z",
+   "additions": 10,
+   "deletions": 9,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Enable more than 3 quick reply options in frontend",
+   "url": "https://github.com/glific/glific-frontend/pull/3551",
+   "mergedAt": "2025-10-10T13:37:38Z",
+   "additions": 25,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Preserve existing optin_time when importing contacts unless explicitly provided",
+   "url": "https://github.com/glific/glific/pull/4451",
+   "mergedAt": "2025-10-09T12:01:35Z",
+   "additions": 81,
+   "deletions": 16,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Clean up redundant test assertions in Other Settings and Registration tests",
+   "url": "https://github.com/glific/cypress-testing/pull/193",
+   "mergedAt": "2025-10-01T17:02:46Z",
+   "additions": 0,
+   "deletions": 8,
+   "repo": "glific/cypress-testing",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Remove Support team tagging for all discord bot",
+   "url": "https://github.com/glific/discord-ai-bot/pull/31",
+   "mergedAt": "2025-10-01T09:52:30Z",
+   "additions": 1,
+   "deletions": 9,
+   "repo": "glific/discord-ai-bot",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Replace hamburger menu with collapsible side arrow icon when it open",
+   "url": "https://github.com/glific/glific-frontend/pull/3542",
+   "mergedAt": "2025-10-01T05:23:35Z",
+   "additions": 2,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Replace hamburger menu with collapsible side arrow icon  when it open",
+   "url": "https://github.com/glific/glific-frontend/pull/3529",
+   "mergedAt": "2025-09-30T10:22:40Z",
+   "additions": 1489,
+   "deletions": 464,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Quick Onboarding ",
+   "url": "https://github.com/glific/glific-frontend/pull/3495",
+   "mergedAt": "2025-09-29T12:08:15Z",
+   "additions": 491,
+   "deletions": 101,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Quick Onboarding: UI Enhancements: Improve App ID Placeholder, Default Checkbox Selection, and Form Spacing",
+   "url": "https://github.com/glific/glific-frontend/pull/3530",
+   "mergedAt": "2025-09-29T08:47:42Z",
+   "additions": 18,
+   "deletions": 9,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Removed  ID from Import Contacts API payload and enabled automatic organization id  detection.",
+   "url": "https://github.com/glific/glific/pull/4430",
+   "mergedAt": "2025-09-29T07:33:58Z",
+   "additions": 7,
+   "deletions": 57,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Remove unused parameter from ImportContacts Api payload",
+   "url": "https://github.com/glific/glific-frontend/pull/3526",
+   "mergedAt": "2025-09-29T07:33:39Z",
+   "additions": 4,
+   "deletions": 8,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Regenerate reCAPTCHA token on form submit to prevent expiry on page load",
+   "url": "https://github.com/glific/glific-frontend/pull/3534",
+   "mergedAt": "2025-09-29T07:11:28Z",
+   "additions": 27,
+   "deletions": 48,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Add asterisks to label and placeholder for required field ",
+   "url": "https://github.com/glific/glific-frontend/pull/3516",
+   "mergedAt": "2025-09-24T05:40:42Z",
+   "additions": 109,
+   "deletions": 55,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Quick Onboarding: Replaced Default “NA” Text with “To be updated” inside Gupshup tab in setting",
+   "url": "https://github.com/glific/glific-frontend/pull/3525",
+   "mergedAt": "2025-09-23T14:49:52Z",
+   "additions": 8,
+   "deletions": 4,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Quick Onboarding: Update terms link and add consent to registration page ",
+   "url": "https://github.com/glific/glific-frontend/pull/3506",
+   "mergedAt": "2025-09-22T12:22:43Z",
+   "additions": 63,
+   "deletions": 12,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Quick Onboarding: Add constant box to the user table",
+   "url": "https://github.com/glific/glific/pull/4415",
+   "mergedAt": "2025-09-15T04:24:15Z",
+   "additions": 24,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Quick Onboarding: Improve field ordering in gupshup and registration page",
+   "url": "https://github.com/glific/glific-frontend/pull/3507",
+   "mergedAt": "2025-09-11T17:40:58Z",
+   "additions": 34,
+   "deletions": 24,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Quick onboarding: Gupshup credentials lock when App ID is present, with confirmation dialog shown",
+   "url": "https://github.com/glific/glific-frontend/pull/3437",
+   "mergedAt": "2025-09-01T04:54:48Z",
+   "additions": 101,
+   "deletions": 12,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Quick Onboarding: Add metrics for quick onboarding",
+   "url": "https://github.com/glific/glific/pull/4379",
+   "mergedAt": "2025-08-27T18:13:09Z",
+   "additions": 9,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Quick Onboarding: Handle One-Time Bot Number Update for Organization and NGO Main Account",
+   "url": "https://github.com/glific/glific/pull/4366",
+   "mergedAt": "2025-08-26T09:54:17Z",
+   "additions": 226,
+   "deletions": 9,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Add email field to my account page",
+   "url": "https://github.com/glific/glific-frontend/pull/3430",
+   "mergedAt": "2025-08-21T04:47:49Z",
+   "additions": 10,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Add Email Support in User and Registration API",
+   "url": "https://github.com/glific/glific/pull/4362",
+   "mergedAt": "2025-08-18T09:15:02Z",
+   "additions": 40,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Add support_mail function  to notify Glific Support after partner onboarding",
+   "url": "https://github.com/glific/glific/pull/4352",
+   "mergedAt": "2025-08-13T12:41:34Z",
+   "additions": 1,
+   "deletions": 0,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Update HSM template documentation",
+   "url": "https://github.com/glific/docs/pull/396",
+   "mergedAt": "2025-08-13T12:26:24Z",
+   "additions": 63,
+   "deletions": 47,
+   "repo": "glific/docs",
+   "lang": "JavaScript",
+   "color": "#f1e05a"
+  },
+  {
+   "title": "Handle invalid regex patterns in flow execution",
+   "url": "https://github.com/glific/glific/pull/4349",
+   "mergedAt": "2025-08-13T06:21:42Z",
+   "additions": 57,
+   "deletions": 9,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Remove checkout of specific branch in cypress testing workflow",
+   "url": "https://github.com/glific/glific-frontend/pull/3421",
+   "mergedAt": "2025-08-07T15:14:59Z",
+   "additions": 0,
+   "deletions": 1,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Add footer to session template",
+   "url": "https://github.com/glific/glific/pull/4293",
+   "mergedAt": "2025-08-07T13:38:19Z",
+   "additions": 96,
+   "deletions": 8,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Add footer field to HSM component with validation",
+   "url": "https://github.com/glific/glific-frontend/pull/3397",
+   "mergedAt": "2025-08-07T06:03:20Z",
+   "additions": 62,
+   "deletions": 12,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Fix Google Sheet sync metrics",
+   "url": "https://github.com/glific/glific/pull/4318",
+   "mergedAt": "2025-07-28T07:21:23Z",
+   "additions": 11,
+   "deletions": 8,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Cascade Delete Contact When Deleting Default Profile",
+   "url": "https://github.com/glific/glific/pull/4284",
+   "mergedAt": "2025-07-16T11:17:32Z",
+   "additions": 21,
+   "deletions": 4,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Fix dialog close behavior",
+   "url": "https://github.com/glific/glific-frontend/pull/3391",
+   "mergedAt": "2025-07-15T09:52:15Z",
+   "additions": 22,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Adding cues",
+   "url": "https://github.com/glific/glific-frontend/pull/3382",
+   "mergedAt": "2025-07-11T11:33:51Z",
+   "additions": 63,
+   "deletions": 42,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Corrected the broken link",
+   "url": "https://github.com/glific/glific-frontend/pull/3388",
+   "mergedAt": "2025-07-10T17:34:08Z",
+   "additions": 1,
+   "deletions": 2,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Save and Notify Template Failure Reasons from Gupshup",
+   "url": "https://github.com/glific/glific/pull/4265",
+   "mergedAt": "2025-07-10T03:55:24Z",
+   "additions": 107,
+   "deletions": 7,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Prevent sync failure when gid is missing in Google Sheet URL",
+   "url": "https://github.com/glific/glific/pull/4280",
+   "mergedAt": "2025-07-09T14:33:13Z",
+   "additions": 3,
+   "deletions": 2,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Trim leading spaces from media URL",
+   "url": "https://github.com/glific/glific-frontend/pull/3369",
+   "mergedAt": "2025-07-04T14:04:42Z",
+   "additions": 46,
+   "deletions": 17,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Rename template message to HSM template",
+   "url": "https://github.com/glific/glific-frontend/pull/3379",
+   "mergedAt": "2025-07-01T07:01:53Z",
+   "additions": 4,
+   "deletions": 4,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": " update README.md ",
+   "url": "https://github.com/glific/glific-frontend/pull/3355",
+   "mergedAt": "2025-06-30T23:45:39Z",
+   "additions": 150,
+   "deletions": 48,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Updated the Contact Management description ",
+   "url": "https://github.com/glific/glific-frontend/pull/3366",
+   "mergedAt": "2025-06-30T23:01:38Z",
+   "additions": 213,
+   "deletions": 87,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Update HTTP link to SSH in readme",
+   "url": "https://github.com/glific/glific/pull/4256",
+   "mergedAt": "2025-06-27T13:51:21Z",
+   "additions": 5,
+   "deletions": 6,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Update README.md",
+   "url": "https://github.com/glific/glific/pull/4202",
+   "mergedAt": "2025-06-24T11:22:55Z",
+   "additions": 285,
+   "deletions": 234,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "HSM Templates: Make english default language",
+   "url": "https://github.com/glific/glific-frontend/pull/3361",
+   "mergedAt": "2025-06-22T23:37:09Z",
+   "additions": 6,
+   "deletions": 3,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Add is_active filter to profile listing API ",
+   "url": "https://github.com/glific/glific/pull/4226",
+   "mergedAt": "2025-06-20T14:03:14Z",
+   "additions": 28,
+   "deletions": 3,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Update “Add Files” Button Label",
+   "url": "https://github.com/glific/glific-frontend/pull/3342",
+   "mergedAt": "2025-06-12T15:25:34Z",
+   "additions": 5,
+   "deletions": 6,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
+  {
+   "title": "Enhance contact import validation",
+   "url": "https://github.com/glific/glific/pull/4201",
+   "mergedAt": "2025-06-12T03:51:43Z",
+   "additions": 98,
+   "deletions": 18,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
+  {
+   "title": "Swagger UI: Simplify #31 #167",
+   "url": "https://github.com/ProjectTech4DevAI/kaapi-backend/pull/170",
+   "mergedAt": "2025-05-09T04:25:07Z",
+   "additions": 38,
+   "deletions": 13,
+   "repo": "ProjectTech4DevAI/kaapi-backend",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": "Move Seed Logic to a Separate Script Using JSON Files Seed the data #153",
+   "url": "https://github.com/ProjectTech4DevAI/kaapi-backend/pull/159",
+   "mergedAt": "2025-04-24T08:39:09Z",
+   "additions": 292,
+   "deletions": 157,
+   "repo": "ProjectTech4DevAI/kaapi-backend",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": "Implement Hashing for API Key Storage to Enhance Security #142",
+   "url": "https://github.com/ProjectTech4DevAI/kaapi-backend/pull/158",
+   "mergedAt": "2025-04-22T13:28:35Z",
+   "additions": 284,
+   "deletions": 26,
+   "repo": "ProjectTech4DevAI/kaapi-backend",
+   "lang": "Python",
+   "color": "#3572A5"
+  },
+  {
+   "title": "Remove Unused Item Model",
+   "url": "https://github.com/ProjectTech4DevAI/kaapi-backend/pull/119",
+   "mergedAt": "2025-04-08T13:40:04Z",
+   "additions": 43,
+   "deletions": 350,
+   "repo": "ProjectTech4DevAI/kaapi-backend",
+   "lang": "Python",
+   "color": "#3572A5"
+  }
+ ]
+}

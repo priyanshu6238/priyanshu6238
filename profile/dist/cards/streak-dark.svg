@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-label="2-day current streak, active on 248 of the last 368 days">
+<title>2-day current streak, active on 248 of the last 368 days</title>
+<rect x="6" y="6" width="428" height="188" rx="14" fill="#121821" stroke="#232c38"/>
+
+<text x="30" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#ff8a3d" text-anchor="start">//</text><text x="52" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#8a96a6" text-anchor="start" letter-spacing="1.2">STREAK</text>
+<text x="30" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#ff8a3d" text-anchor="start" letter-spacing="-1.5">2</text>
+<text x="65.3" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#e8edf3" text-anchor="start">days</text>
+<text x="32" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#8a96a6" text-anchor="start">current streak</text>
+<line x1="30" y1="140" x2="250" y2="140" stroke="#232c38"/>
+<text x="30" y="168" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8edf3" text-anchor="start">13</text><text x="30" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#8a96a6" text-anchor="start">longest (12 mo)</text>
+<text x="150" y="168" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8edf3" text-anchor="start">248</text><text x="150" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#8a96a6" text-anchor="start">active days</text>
+<g transform="translate(340 106)">
+<circle r="44" fill="none" stroke="#1a222d" stroke-width="10"/>
+<circle r="44" fill="none" stroke="#3dd6b5" stroke-width="10" stroke-linecap="round" stroke-dasharray="186.3 276.5" transform="rotate(-90)"/>
+<text x="0" y="6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#e8edf3" text-anchor="middle">67%</text>
+<text x="0" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#8a96a6" text-anchor="middle">days active</text>
+</g>
+</svg>

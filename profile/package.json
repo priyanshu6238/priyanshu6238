@@ -1,0 +1,7 @@
+{
+  "name": "profile-readme",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node src/index.mjs" },
+  "engines": { "node": ">=20" }
+}

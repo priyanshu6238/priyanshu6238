@@ -1,0 +1,131 @@
+{
+  "login": "priyanshu6238",
+  "name": "Priyanshu Singh",
+  "role": "Backend & Full-Stack Developer · Open Source",
+  "tagline": "I build backend tools that solve real problems, mostly in Elixir, TypeScript and Python.",
+  "meta": [
+    "Mathematics & Computing @ NIT Hamirpur",
+    "Uttar Pradesh, India",
+    "Contributor @ Glific (Project Tech4Dev)"
+  ],
+  "now": [
+    [
+      "Building",
+      "Flow Builder v2 for Glific, on React Flow"
+    ],
+    [
+      "Open source",
+      "Shipping fixes and features to Glific every week"
+    ],
+    [
+      "Learning",
+      "Elixir/OTP internals, system design"
+    ],
+    [
+      "Looking for",
+      "DMP 2026 and backend internships"
+    ]
+  ],
+  "stack": [
+    [
+      "Languages",
+      [
+        "Elixir",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Kotlin",
+        "C++"
+      ]
+    ],
+    [
+      "Backend",
+      [
+        "Phoenix",
+        "Absinthe GraphQL",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Oban"
+      ]
+    ],
+    [
+      "Frontend",
+      [
+        "React",
+        "Apollo",
+        "Material UI",
+        "React Flow",
+        "Vite"
+      ]
+    ],
+    [
+      "Tools",
+      [
+        "Git",
+        "Docker",
+        "GitHub Actions",
+        "GCP",
+        "Jest",
+        "Vitest"
+      ]
+    ]
+  ],
+  "projects": [
+    {
+      "name": "Glific",
+      "tag": "CONTRIBUTOR",
+      "desc": "Two-way WhatsApp platform used by NGOs across India",
+      "url": "https://github.com/glific/glific",
+      "lang": "Elixir"
+    },
+    {
+      "name": "Glific Frontend",
+      "tag": "CONTRIBUTOR",
+      "desc": "React + Apollo dashboard for Glific",
+      "url": "https://github.com/glific/glific-frontend",
+      "lang": "TypeScript"
+    },
+    {
+      "name": "Flow Editor",
+      "tag": "CONTRIBUTOR",
+      "desc": "Glific's visual drag-and-drop chatbot flow builder",
+      "url": "https://github.com/glific/floweditor",
+      "lang": "TypeScript"
+    },
+    {
+      "name": "Financial Manager",
+      "tag": "PROJECT",
+      "desc": "Budgeting and expense-tracking app",
+      "url": "https://github.com/priyanshu6238/Financial-manager",
+      "lang": "Java"
+    },
+    {
+      "name": "Hostel Manager",
+      "tag": "PROJECT",
+      "desc": "Android app for hostel management",
+      "url": "https://github.com/priyanshu6238/hostelManagerApp",
+      "lang": "Kotlin"
+    },
+    {
+      "name": "College Analytics",
+      "tag": "RESEARCH",
+      "desc": "Analysis of engineering-college efficiency",
+      "url": "https://github.com/priyanshu6238/Research-and-Analysis-on-Engineering-College-Performance-Efficiency1",
+      "lang": "Python"
+    }
+  ],
+  "links": [
+    [
+      "GitHub",
+      "priyanshu6238",
+      "https://github.com/priyanshu6238"
+    ],
+    [
+      "Glific",
+      "glific.org",
+      "https://glific.org"
+    ]
+  ]
+}
