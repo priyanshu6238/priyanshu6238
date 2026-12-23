@@ -20,17 +20,17 @@
 <path d="M38 83l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="87" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">fix(gupshup): authorize v1 msg API with the universal token instead of the ap…</text>
 <text x="68" y="105" font-family="'PSMono',Consolas,monospace" font-size="10.5" font-weight="500" fill="#68625a" text-anchor="start">glific/glific   +58 −46</text>
-<text x="848" y="87" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">today</text></g><g class="r" style="animation-delay:0.11s"><line x1="32" y1="112" x2="848" y2="112" stroke="#e7e4de"/>
+<text x="848" y="87" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">1d ago</text></g><g class="r" style="animation-delay:0.11s"><line x1="32" y1="112" x2="848" y2="112" stroke="#e7e4de"/>
 <rect x="32" y="118" width="22" height="22" rx="7" fill="#f4f2ee"/>
 <path d="M38 129l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="133" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">fix(gcs): Remove bucket logging functionality and related code</text>
 <text x="68" y="151" font-family="'PSMono',Consolas,monospace" font-size="10.5" font-weight="500" fill="#68625a" text-anchor="start">glific/glific   +27 −131</text>
-<text x="848" y="133" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">today</text></g><g class="r" style="animation-delay:0.16999999999999998s"><line x1="32" y1="158" x2="848" y2="158" stroke="#e7e4de"/>
+<text x="848" y="133" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">1d ago</text></g><g class="r" style="animation-delay:0.16999999999999998s"><line x1="32" y1="158" x2="848" y2="158" stroke="#e7e4de"/>
 <rect x="32" y="164" width="22" height="22" rx="7" fill="#f4f2ee"/>
 <path d="M38 175l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="179" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">feat(settings): Staff, Web channel, Flows and integrations in Settings</text>
 <text x="68" y="197" font-family="'PSMono',Consolas,monospace" font-size="10.5" font-weight="500" fill="#68625a" text-anchor="start">glific/glific-console   +4,613 −62</text>
-<text x="848" y="179" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">today</text></g><g class="r" style="animation-delay:0.22999999999999998s"><line x1="32" y1="204" x2="848" y2="204" stroke="#e7e4de"/>
+<text x="848" y="179" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">1d ago</text></g><g class="r" style="animation-delay:0.22999999999999998s"><line x1="32" y1="204" x2="848" y2="204" stroke="#e7e4de"/>
 <rect x="32" y="210" width="22" height="22" rx="7" fill="#f4f2ee"/>
 <path d="M38 221l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="225" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">fix(gupshup): authorize v1 msg API with the universal token instead of the ap…</text>
