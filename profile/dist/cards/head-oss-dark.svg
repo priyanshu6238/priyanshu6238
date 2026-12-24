@@ -17,5 +17,5 @@
 <circle cx="40" cy="42" r="7" fill="#ff7849" class="r"/>
 <text x="60" y="52" font-family="'PSDisplay','Arial Black',sans-serif" font-size="28" font-weight="700" fill="#f3f1ec" text-anchor="start" letter-spacing="-1" class="r" style="animation-delay:0.05s">Open source</text>
 <line x1="246.016" y1="42" x2="651" y2="42" stroke="#20252e" stroke-dasharray="2 6" stroke-linecap="round" class="f" style="animation-delay:.2s"/>
-<text x="840" y="46" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#9a9fa8" text-anchor="end" letter-spacing="1.6" class="r" style="animation-delay:0.1s">376 PRS MERGED · 11 REPOS</text>
+<text x="840" y="46" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#9a9fa8" text-anchor="end" letter-spacing="1.6" class="r" style="animation-delay:0.1s">377 PRS MERGED · 11 REPOS</text>
 </svg>

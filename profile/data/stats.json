@@ -1,15 +1,15 @@
 {
- "fetchedAt": "2026-12-24T06:17:07.973Z",
+ "fetchedAt": "2026-12-24T23:02:07.807Z",
  "createdAt": "2022-08-19T19:33:43Z",
  "followers": 3,
  "publicRepos": 16,
- "lastYearTotal": 1250,
+ "lastYearTotal": 1257,
  "perYear": {
   "2022": 7,
   "2023": 7,
   "2024": 4,
   "2025": 544,
-  "2026": 1234
+  "2026": 1241
  },
  "days": [
   {
@@ -1486,7 +1486,7 @@
   },
   {
    "date": "2026-12-24",
-   "contributionCount": 1
+   "contributionCount": 8
   }
  ],
  "weeks": [
@@ -1963,10 +1963,20 @@
    7,
    16,
    5,
-   1
+   8
   ]
  ],
  "prs": [
+  {
+   "title": "chore(ci): switch to Gigalixir's own deploy action with API key auth",
+   "url": "https://github.com/glific/glific/pull/6455",
+   "mergedAt": "2026-12-24T13:40:15Z",
+   "additions": 17,
+   "deletions": 17,
+   "repo": "glific/glific",
+   "lang": "Elixir",
+   "color": "#8847B9"
+  },
   {
    "title": "fix(gupshup): authorize v1 msg API with the universal token instead of the app API key",
    "url": "https://github.com/glific/glific/pull/6446",
