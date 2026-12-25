@@ -20,7 +20,7 @@
 <path d="M38 83l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="87" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">chore(ci): switch to Gigalixir's own deploy action with API key auth</text>
 <text x="68" y="105" font-family="'PSMono',Consolas,monospace" font-size="10.5" font-weight="500" fill="#68625a" text-anchor="start">glific/glific   +17 −17</text>
-<text x="848" y="87" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">today</text></g><g class="r" style="animation-delay:0.11s"><line x1="32" y1="112" x2="848" y2="112" stroke="#e7e4de"/>
+<text x="848" y="87" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">1d ago</text></g><g class="r" style="animation-delay:0.11s"><line x1="32" y1="112" x2="848" y2="112" stroke="#e7e4de"/>
 <rect x="32" y="118" width="22" height="22" rx="7" fill="#f4f2ee"/>
 <path d="M38 129l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="133" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">fix(gupshup): authorize v1 msg API with the universal token instead of the ap…</text>
@@ -40,10 +40,10 @@
 <path d="M38 267l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="271" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">fix(gupshup): authorize v1 msg API with the universal token instead of the ap…</text>
 <text x="68" y="289" font-family="'PSMono',Consolas,monospace" font-size="10.5" font-weight="500" fill="#68625a" text-anchor="start">glific/glific   +58 −46</text>
-<text x="848" y="271" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">2d ago</text></g><g class="r" style="animation-delay:0.35s"><line x1="32" y1="296" x2="848" y2="296" stroke="#e7e4de"/>
+<text x="848" y="271" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">3d ago</text></g><g class="r" style="animation-delay:0.35s"><line x1="32" y1="296" x2="848" y2="296" stroke="#e7e4de"/>
 <rect x="32" y="302" width="22" height="22" rx="7" fill="#f4f2ee"/>
 <path d="M38 313l3.5 3.5 6.5-7" fill="none" stroke="#f2602d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="68" y="317" font-family="'PSSans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#16130f" text-anchor="start">feat: allow editing Gupshup credentials after they are saved</text>
 <text x="68" y="335" font-family="'PSMono',Consolas,monospace" font-size="10.5" font-weight="500" fill="#68625a" text-anchor="start">glific/glific-frontend   +69 −24</text>
-<text x="848" y="317" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">3d ago</text></g>
+<text x="848" y="317" font-family="'PSMono',Consolas,monospace" font-size="11" font-weight="500" fill="#a8a299" text-anchor="end">4d ago</text></g>
 </svg>
