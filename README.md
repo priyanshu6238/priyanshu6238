@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/priyanshu6238"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/hero-dark.svg"><img src="profile/dist/cards/hero-light.svg" width="100%" alt="Priyanshu Singh, Backend &amp; Full-Stack Developer · Open Source"></picture></a>
-<a href="https://github.com/priyanshu6238"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/stats-dark.svg"><img src="profile/dist/cards/stats-light.svg" width="50%" alt="1,803 contributions since 2022, 377 pull requests merged into 11 repositories"></picture></a><a href="https://github.com/priyanshu6238"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/streak-dark.svg"><img src="profile/dist/cards/streak-light.svg" width="50%" alt="4-day current streak, active on 251 of the last 370 days"></picture></a>
+<a href="https://github.com/priyanshu6238"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/stats-dark.svg"><img src="profile/dist/cards/stats-light.svg" width="50%" alt="1,803 contributions since 2022, 377 pull requests merged into 11 repositories"></picture></a><a href="https://github.com/priyanshu6238"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/streak-dark.svg"><img src="profile/dist/cards/streak-light.svg" width="50%" alt="0-day current streak, active on 251 of the last 371 days"></picture></a>
 <a href="https://github.com/priyanshu6238"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/heatmap-dark.svg"><img src="profile/dist/cards/heatmap-light.svg" width="100%" alt="1,257 contributions in the last 12 months"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/head-oss-dark.svg"><img src="profile/dist/cards/head-oss-light.svg" width="100%" alt="Open source"></picture>
 <a href="https://github.com/pulls?q=is%3Apr+author%3Apriyanshu6238+-user%3Apriyanshu6238+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/oss-dark.svg"><img src="profile/dist/cards/oss-light.svg" width="100%" alt="377 pull requests merged into 11 repositories: glific/glific 175, glific/glific-frontend 144, glific/floweditor 14, glific/cypress-testing 8, glific/discord-ai-bot 8, glific/docs 7"></picture></a>
@@ -28,6 +28,6 @@
 </picture>
 </details>
 
-<sub>Refreshed automatically every 6 hours · last update 2026-12-25 23:00 UTC</sub>
+<sub>Refreshed automatically every 6 hours · last update 2026-12-26 06:05 UTC</sub>
 
 </div>
