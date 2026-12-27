@@ -1,15 +1,15 @@
 {
- "fetchedAt": "2026-12-27T13:29:38.386Z",
+ "fetchedAt": "2026-12-27T22:23:56.382Z",
  "createdAt": "2022-08-19T19:33:43Z",
  "followers": 3,
  "publicRepos": 16,
- "lastYearTotal": 1416,
+ "lastYearTotal": 1419,
  "perYear": {
   "2022": 7,
   "2023": 7,
   "2024": 4,
   "2025": 576,
-  "2026": 1400
+  "2026": 1403
  },
  "days": [
   {
@@ -1470,7 +1470,7 @@
   },
   {
    "date": "2026-12-27",
-   "contributionCount": 2
+   "contributionCount": 5
   }
  ],
  "weeks": [
@@ -1943,10 +1943,20 @@
    0
   ],
   [
-   2
+   5
   ]
  ],
  "prs": [
+  {
+   "title": "fix: allow a public host for Cypress sample media",
+   "url": "https://github.com/glific/glific-frontend/pull/4261",
+   "mergedAt": "2026-12-27T18:23:06Z",
+   "additions": 7,
+   "deletions": 3,
+   "repo": "glific/glific-frontend",
+   "lang": "TypeScript",
+   "color": "#3178c6"
+  },
   {
    "title": "chore(ci): switch to Gigalixir's own deploy action with API key auth",
    "url": "https://github.com/glific/glific/pull/6455",
